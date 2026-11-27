@@ -1,3 +1,422 @@
 
-<h1> this is a product of tharu cultural food items dhikri, chatni, sekuwa, achar etc. </h1>
-<h1>  we serve you our cultures... </h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tharu Cultural Foods</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffaf0;
+    color: #333;
+}
+
+header {
+    background: #17452f;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #f5c76b;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f5c76b;
+}
+
+.hero {
+    min-height: 550px;
+    background: linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.55)
+    ),
+    url('https://images.unsplash.com/photo-1547592180-85f173990554?w=1500')
+    center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    color: #f5c76b;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.btn {
+    display: inline-block;
+    background: #c56a37;
+    color: white;
+    padding: 13px 28px;
+    margin-top: 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #e09a50;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 70px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #17452f;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #777;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.10);
+    transition: .3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    color: #17452f;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.food-info p {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.7;
+}
+
+.about {
+    background: #f0e8d8;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+    color: #555;
+}
+
+.contact {
+    text-align: center;
+}
+
+footer {
+    background: #17452f;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer span {
+    color: #f5c76b;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Tharu Cultural Foods</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#foods">Our Foods</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <div>
+        <h1>Welcome to Tharu Cultural Foods</h1>
+
+        <p>
+            Discover the authentic taste of Tharu culture.
+            Enjoy traditional foods, local spices and
+            delicious recipes from the heart of Nepal's Terai.
+        </p>
+
+        <a href="#foods" class="btn">Explore Our Foods</a>
+    </div>
+</div>
+
+<!-- FOOD MENU -->
+<section id="foods">
+
+    <div class="section-title">
+        <h2>Our Traditional Foods</h2>
+        <p>Experience the delicious taste of Tharu culture.</p>
+    </div>
+
+    <div class="food-grid">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?w=600" alt="Dhikri">
+            <div class="food-info">
+                <h3>Dhikri</h3>
+                <p>Traditional steamed rice flour delicacy
+                prepared especially during festivals.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=600" alt="Fish chutney">
+            <div class="food-info">
+                <h3>Sukeko Maccha ko Chatni</h3>
+                <p>Delicious dried fish chutney mixed with
+                chilli and traditional spices.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600" alt="Potato pickle">
+            <div class="food-info">
+                <h3>Aaluko Achar</h3>
+                <p>Spicy and tangy potato pickle prepared
+                with local spices.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=600" alt="Pork sekuwa">
+            <div class="food-info">
+                <h3>Pork Meat Sekuwa</h3>
+                <p>Juicy pork pieces marinated with spices
+                and grilled to perfection.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=600" alt="Ghonghi">
+            <div class="food-info">
+                <h3>Ghonghi</h3>
+                <p>Traditional freshwater snail delicacy
+                cooked with aromatic spices.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600" alt="Musa ko masu">
+            <div class="food-info">
+                <h3>Musa ko Masu</h3>
+                <p>A distinctive traditional meat dish
+                enjoyed in some Tharu communities.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600" alt="Tomato chutney">
+            <div class="food-info">
+                <h3>Tomato Chutney</h3>
+                <p>Fresh tomato chutney mixed with garlic,
+                chilli and herbs.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1563246200-7f9f1a9f3c2d?w=600" alt="Bagiya">
+            <div class="food-info">
+                <h3>Bagiya</h3>
+                <p>Traditional rice flour dumplings
+                enjoyed during special occasions.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600" alt="Rice and vegetables">
+            <div class="food-info">
+                <h3>Local Saag & Bhat</h3>
+                <p>Traditional rice served with fresh
+                seasonal green vegetables.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="section-title">
+        <h2>About Tharu Culture</h2>
+    </div>
+
+    <p>
+        Tharu culture is one of the beautiful cultural heritages
+        of Nepal. Traditional Tharu foods reflect the lifestyle,
+        agricultural practices, local ingredients and traditions
+        of the Terai region. Every dish has its own story and
+        cultural importance. Our aim is to introduce and preserve
+        these traditional flavours for future generations.
+    </p>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <div class="section-title">
+        <h2>Visit Our Food World</h2>
+        <p>Come and experience the authentic taste of Tharu culture!</p>
+
+        <a href="mailto:hello@tharuculturalfoods.com" class="btn">
+            Contact Us
+        </a>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        © 2026 <span>Tharu Cultural Foods</span>.
+        All Rights Reserved.
+    </p>
+
+    <p>Made with ❤️ to celebrate Tharu culture.</p>
+</footer>
+
+<!-- JQUERY -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<script>
+$(document).ready(function() {
+
+    // Smooth scrolling
+    $('nav a, .btn').on('click', function(e) {
+
+        var target = $(this).attr('href');
+
+        if (target && target.startsWith('#')) {
+            e.preventDefault();
+
+            $('html, body').animate({
+                scrollTop: $(target).offset().top - 70
+            }, 700);
+        }
+
+    });
+
+    // Food card hover effect
+    $('.food-card').hover(
+        function() {
+            $(this).css('box-shadow',
+                '0 12px 30px rgba(0,0,0,0.18)');
+        },
+        function() {
+            $(this).css('box-shadow',
+                '0 5px 20px rgba(0,0,0,0.10)');
+        }
+    );
+
+});
+</script>
+
+</body>
+</html>
