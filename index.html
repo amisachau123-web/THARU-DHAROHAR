@@ -2,285 +2,272 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tharu Cultural Foods</title>
-<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THARU DHAROHAR | Traditional Tharu Foods, Clothing, Jewellery and Crafts of Nepal</title>
+<meta name="description" content="THARU DHAROHAR (थारु धरोहर) celebrates Tharu culture: traditional foods, clothing, silver jewellery, handicrafts, festivals and stories from Nepal's Terai.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--sal:#12301f;--sal2:#1c4530;--gold:#e0a512;--chili:#b8321f;--rice:#f4f1e8;--ink:#1b1a17;--muted:#4a4739;--d:'Rozha One',Georgia,serif;--b:'Mukta','Segoe UI',system-ui,sans-serif}
+:root{--br:#49362B;--gd:#D5B98A;--cr:#F4EBDD;--tc:#873F2D;--dk:#29251F}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--b);background:var(--rice);color:var(--ink);line-height:1.6;font-size:17px}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.15}
-section{padding:58px 0}
-.soft{background:#e9e4d3}
-.dark{background:var(--sal);color:var(--rice)}
-.zig{height:16px;background-color:var(--chili);background-image:linear-gradient(135deg,var(--gold) 25%,transparent 25%),linear-gradient(225deg,var(--gold) 25%,transparent 25%),linear-gradient(315deg,var(--gold) 25%,transparent 25%),linear-gradient(45deg,var(--gold) 25%,transparent 25%);background-size:16px 16px;background-position:-8px 0,-8px 0,0 0,0 0}
-.dots{background-image:radial-gradient(rgba(224,165,18,.25) 2px,transparent 2.5px);background-size:26px 26px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:17px/1.65 'Mukta',system-ui,sans-serif;background:var(--cr);color:var(--dk)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;line-height:1.15}
+:focus-visible{outline:3px solid var(--tc);outline-offset:2px}
+.w{max-width:1140px;margin:auto;padding:0 20px}
+section{padding:70px 0}
+.alt{background:#ebdfc9}
+.band{height:14px;background:repeating-linear-gradient(45deg,var(--gd) 0 7px,var(--br) 7px 14px)}
+.hd{margin-bottom:26px;max-width:680px}
+.hd h2{font-size:clamp(2rem,4vw,2.9rem);color:var(--br)}
+.hd p{margin-top:6px;color:#5a4a3e}
+.note{background:#fff;border-left:5px solid var(--tc);padding:12px 16px;border-radius:0 12px 12px 0;font-size:.92rem;margin-bottom:22px}
+button{font:inherit;cursor:pointer}
+.btn{display:inline-block;background:var(--gd);color:var(--dk);font-weight:700;padding:11px 26px;border-radius:999px;border:2px solid var(--gd);text-decoration:none}
+.btn:hover{background:var(--cr)}
+.btn.o{background:transparent;color:var(--cr);border-color:var(--gd)}
+.btn.o:hover{background:var(--gd);color:var(--dk)}
 
-header.top{position:sticky;top:0;z-index:50;background:var(--sal);color:var(--rice);box-shadow:0 2px 0 var(--gold)}
-nav{display:flex;align-items:center;justify-content:space-between;height:62px;gap:14px}
-.logo{font-family:var(--d);font-size:1.2rem;color:var(--gold);text-decoration:none;white-space:nowrap}
-nav ul{display:flex;gap:16px;list-style:none}
-nav ul a{color:inherit;text-decoration:none;font-weight:600;font-size:.92rem}
-nav ul a:hover{color:var(--gold)}
-#cartBtn{background:var(--gold);color:var(--ink);border:0;border-radius:999px;padding:8px 16px;font:700 .92rem var(--b);cursor:pointer;white-space:nowrap}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--br);color:var(--cr);box-shadow:0 2px 0 var(--gd)}
+nav{display:flex;align-items:center;gap:14px;height:68px}
+.lg{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gd);margin-right:auto}
+.lg i{width:38px;height:38px;border-radius:50%;border:2px solid var(--gd);display:grid;place-items:center;font:700 1.2rem 'Mukta',sans-serif;font-style:normal}
+.lg b{font:700 1.35rem 'Cormorant Garamond',serif;letter-spacing:.06em}
+#nl{display:flex;gap:16px;list-style:none}
+#nl a{color:inherit;text-decoration:none;font-size:.9rem;font-weight:600;padding:4px 0;border-bottom:2px solid transparent}
+#nl a:hover{border-color:var(--gd)}
+.ib{background:none;border:0;color:var(--cr);font-size:1.25rem;position:relative;padding:6px}
+.ib span{position:absolute;top:-4px;right:-6px;background:var(--tc);color:#fff;font-size:.7rem;border-radius:999px;padding:0 6px}
+#bg{display:none}
 
-.hero{background:var(--sal);color:var(--rice);padding:78px 0 62px}
-.hero h1{font-size:clamp(2.4rem,6.5vw,4.6rem)}
-.slogan{font-family:var(--d);color:var(--gold);font-size:clamp(1.2rem,3vw,1.8rem);margin-top:12px}
-.hero p{max-width:58ch;margin:16px 0 24px;color:#d9dfd0}
-.btn{display:inline-block;background:var(--gold);color:var(--ink);font-weight:700;padding:11px 26px;border-radius:999px;text-decoration:none;border:0;font:700 1rem var(--b);cursor:pointer}
+/* hero */
+.hero{background:linear-gradient(rgba(41,37,31,.72),rgba(41,37,31,.8)),url(images/lehanga.jpg) center/cover var(--br);color:var(--cr);padding:120px 0 100px}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.8rem);max-width:15ch}
+.hero p{max-width:56ch;margin:16px 0 26px;font-size:1.1rem;color:#eadfc9}
+.hero .tg{color:var(--gd);font:700 1.2rem 'Cormorant Garamond',serif;letter-spacing:.08em;margin-bottom:10px}
+.hero .btn{margin:0 10px 10px 0}
 
-.head{margin-bottom:22px;max-width:640px}
-.head h2{font-size:clamp(1.9rem,4vw,2.7rem);color:var(--sal)}
-.dark .head h2{color:var(--gold)}
-.head p{color:var(--muted);margin-top:6px}
-.dark .head p{color:#cfd8c6}
+/* cards */
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.c{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 14px rgba(41,37,31,.14);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.c:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(41,37,31,.2)}
+.im{aspect-ratio:4/3;overflow:hidden;background:#d9ccb4;position:relative}
+.im img{width:100%;height:100%;object-fit:cover;transition:transform .4s;cursor:zoom-in}
+.c:hover .im img{transform:scale(1.06)}
+.ph{display:grid;place-items:center;text-align:center;padding:14px;height:100%;font-size:.88rem;color:var(--br);background:repeating-linear-gradient(45deg,#e6d9bf 0 10px,#dccdae 10px 20px)}
+.hb{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#aaa;font-size:1.1rem}
+.hb.on{color:var(--tc)}
+.b{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.b small{color:var(--tc);font-weight:700}
+.b h3{font-size:1.4rem;color:var(--br)}
+.b p{font-size:.93rem;color:#5a4a3e;flex:1}
+.pr{font-weight:700;color:var(--br)}
+.pr em{font:400 .75rem 'Mukta';color:#7a6a5e;margin-left:4px}
+.bt{display:flex;gap:8px;margin-top:8px}
+.bt button{flex:1;padding:8px 10px;border-radius:999px;border:2px solid var(--br);background:transparent;color:var(--br);font-weight:700;font-size:.85rem}
+.bt .ad{background:var(--br);color:var(--gd)}
+.bt button:hover{background:var(--tc);border-color:var(--tc);color:#fff}
+.ic{background:#fff;border-radius:18px;padding:20px 22px;border-top:5px solid var(--gd);box-shadow:0 3px 10px rgba(41,37,31,.1)}
+.ic h3{font-size:1.35rem;color:var(--tc);margin-bottom:4px}
+.ic p{font-size:.93rem;color:#5a4a3e}
+.ic button{margin-top:10px;background:var(--br);color:var(--gd);border:0;border-radius:999px;padding:7px 18px;font-weight:700;font-size:.85rem}
 
-.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-.about div{background:var(--sal2);border-left:6px solid var(--gold);border-radius:0 14px 14px 0;padding:18px 20px}
-.about h3{color:var(--gold);font-size:1.15rem;margin-bottom:4px}
-.about p{font-size:.93rem;color:#d3dccb}
+/* shop tools */
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;align-items:center}
+.tools input[type=search],.tools select{padding:10px 14px;border:2px solid var(--br);border-radius:999px;font:inherit;background:#fff}
+.tools input[type=search]{flex:1;min-width:200px}
+.tools label{display:flex;gap:6px;align-items:center;font-weight:600}
+#dict td,#dict th{padding:8px 12px;text-align:left;border-bottom:1px dashed #b9a98a}
+#dict th{background:var(--br);color:var(--gd)}
+.tw{overflow-x:auto;background:#fff;border-radius:14px;margin-top:10px}
+table{width:100%;border-collapse:collapse;min-width:560px}
 
-.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
-.tab{font:600 .95rem var(--b);padding:7px 18px;border-radius:999px;border:2px solid var(--sal);background:transparent;color:var(--sal);cursor:pointer}
-.tab.on,.tab:hover{background:var(--sal);color:var(--gold)}
-.menu{display:grid;gap:14px}
-.row{display:grid;grid-template-columns:150px 1fr auto;gap:18px;align-items:center;background:#fff;border:2px solid var(--ink);border-radius:4px 20px 4px 20px;padding:12px;box-shadow:4px 4px 0 var(--gold)}
-.row img{width:150px;height:112px;object-fit:cover;border-radius:3px 14px 3px 14px;display:block;cursor:zoom-in;background:#ddd}
-.row h3{font-size:1.25rem;color:var(--sal)}
-.row small{color:var(--chili);font-weight:700}
-.row p{font-size:.93rem;color:var(--muted)}
-.add{background:var(--sal);color:var(--gold);border:0;border-radius:999px;padding:9px 20px;font:700 .9rem var(--b);cursor:pointer;white-space:nowrap}
-.add:hover{background:var(--chili);color:#fff}
+/* forms and footer */
+.fm{display:grid;gap:12px;max-width:560px}
+.fm input,.fm textarea,.nw input{padding:11px 14px;border:2px solid var(--br);border-radius:12px;font:inherit;width:100%;background:#fff}
+.fm label{font-weight:600;font-size:.9rem}
+footer{background:var(--dk);color:#d7cbb4;padding:50px 0 24px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+footer h3{color:var(--gd);margin-bottom:8px;font-size:1.3rem}
+footer a{color:#d7cbb4;display:block;text-decoration:none;padding:2px 0;cursor:pointer}
+footer a:hover{color:var(--gd)}
+.nw{display:flex;gap:8px;margin-top:8px}
+.cp{text-align:center;margin-top:30px;padding-top:18px;border-top:1px solid #4d4438;font-size:.88rem}
 
-#drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--rice);border-left:4px solid var(--gold);z-index:90;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column}
-#drawer.open{transform:none}
-.dh{padding:16px 20px;display:flex;justify-content:space-between;align-items:center;background:var(--sal)}
-.dh h3{color:var(--gold)}
-#closeCart{background:none;border:0;color:var(--rice);font-size:1.8rem;cursor:pointer}
-#items{flex:1;overflow:auto;padding:14px 20px}
-.ci{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed #b9b196}
-.ci b{color:var(--sal)}
-.qty button{width:28px;height:28px;border-radius:50%;border:2px solid var(--sal);background:#fff;font-weight:700;cursor:pointer}
-.qty span{display:inline-block;min-width:26px;text-align:center}
-.foot{padding:16px 20px;border-top:2px solid var(--ink);background:#fff}
-.foot input{width:100%;padding:9px 12px;border:2px solid var(--sal);border-radius:8px;font:inherit;margin-bottom:8px}
-.foot .btn{width:100%;text-align:center}
-#veil{position:fixed;inset:0;background:rgba(10,20,14,.6);display:none;z-index:80}
-#veil.on{display:block}
-#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 20px;border-radius:999px;display:none;z-index:120}
-#modal{position:fixed;inset:0;background:rgba(10,20,14,.88);display:none;align-items:center;justify-content:center;padding:20px;z-index:110}
-#modal.open{display:flex}
-.box{background:var(--rice);max-width:640px;width:100%;max-height:92vh;overflow:auto;border:4px solid var(--gold);border-radius:6px 26px 6px 26px;position:relative}
-.box img{width:100%;max-height:70vh;object-fit:contain;background:#222;display:block}
-.box .t{padding:18px 24px 24px}
-.box h3{font-size:1.6rem;color:var(--sal)}
-.x{position:absolute;top:8px;right:12px;background:var(--rice);border:0;border-radius:50%;width:38px;height:38px;font-size:1.6rem;cursor:pointer}
-footer{background:var(--ink);color:#c9c5b6;padding:34px 0;text-align:center;font-size:.92rem}
-footer b{color:var(--gold);font-family:var(--d);font-weight:400;font-size:1.35rem;display:block}
-@media(max-width:760px){nav ul{display:none}.row{grid-template-columns:100px 1fr}.row img{width:100px;height:80px}.row .add{grid-column:1/-1}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* drawer and modal */
+#dr{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--cr);border-left:4px solid var(--gd);z-index:90;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column}
+#dr.on{transform:none}
+.dh{padding:14px 20px;display:flex;justify-content:space-between;align-items:center;background:var(--br);color:var(--gd)}
+.db{flex:1;overflow:auto;padding:14px 20px}
+.ci{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:8px 0;border-bottom:1px dashed #b9a98a;font-size:.93rem}
+.q button{width:26px;height:26px;border-radius:50%;border:2px solid var(--br);background:#fff;font-weight:700}
+.q span{display:inline-block;min-width:24px;text-align:center}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:1.1rem;margin:12px 0 8px}
+.small{font-size:.8rem;color:#6a5a4e}
+#vl{position:fixed;inset:0;background:rgba(41,37,31,.6);display:none;z-index:80}
+#vl.on{display:block}
+#md{position:fixed;inset:0;background:rgba(41,37,31,.85);display:none;align-items:center;justify-content:center;padding:20px;z-index:110}
+#md.on{display:flex}
+.mb{background:var(--cr);max-width:660px;width:100%;max-height:92vh;overflow:auto;border:4px solid var(--gd);border-radius:20px;position:relative}
+.mb .im{aspect-ratio:auto;max-height:60vh;background:#222}
+.mb .im img{object-fit:contain;cursor:default}
+.mb .t{padding:18px 24px 24px}
+.mb .t h3{font-size:1.9rem;color:var(--br)}
+.mb .t p{margin:6px 0}
+.x{position:absolute;top:8px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--cr);font-size:1.5rem;z-index:2}
+#ts{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--dk);color:#fff;padding:10px 20px;border-radius:999px;display:none;z-index:130;max-width:90%}
+
+@media(max-width:900px){#nl{display:none;position:absolute;top:68px;left:0;right:0;background:var(--br);flex-direction:column;padding:14px 20px}#nl.on{display:flex}#bg{display:block}section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<header class="top"><div class="wrap"><nav>
-  <a class="logo" href="#top">Tharu Cultural Foods</a>
-  <ul id="navlinks">
-    <li><a href="#about">About</a></li>
-    <li data-s="food"><a href="#sec-food">Food</a></li>
-    <li data-s="cloth"><a href="#sec-cloth">Clothing</a></li>
-    <li data-s="jewel"><a href="#sec-jewel">Jewellery</a></li>
-    <li data-s="craft"><a href="#sec-craft">Crafts</a></li>
+<header><div class="w"><nav aria-label="Main">
+  <a class="lg" href="#home"><i aria-hidden="true">थ</i><b>THARU DHAROHAR</b></a>
+  <ul id="nl">
+    <li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#foods">Traditional Foods</a></li>
+    <li><a href="#clothing">Clothing</a></li><li><a href="#jewellery">Jewellery</a></li><li><a href="#crafts">Handicrafts</a></li>
+    <li><a href="#heritage">Cultural Heritage</a></li><li><a href="#shop">Shop</a></li><li><a href="#contact">Contact</a></li>
   </ul>
-  <button id="cartBtn">Order list (<span id="cc">0</span>)</button>
+  <button class="ib" id="sb" aria-label="Search products">🔍</button>
+  <button class="ib" id="cb" aria-label="Open cart">🛒<span id="cc">0</span></button>
+  <button class="ib" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
 </nav></div></header>
 
-<main id="top">
-<div class="hero dots"><div class="wrap">
-  <h1>Tharu Cultural Foods</h1>
-  <div class="slogan">Slow-steamed, warmly shared: the Terai on a plate.</div>
-  <p>Authentic Tharu food, clothing, silver jewellery and handwoven crafts from Nepal's Terai. Add what you like to your order list and send it on WhatsApp.</p>
-  <a class="btn" href="#sec-food">Browse the products</a>
-</div></div>
-<div class="zig"></div>
+<main>
+<section class="hero" id="home"><div class="w">
+  <div class="tg">थारु धरोहर · Our Culture. Our Identity. Our Pride.</div>
+  <h1>Discover the Beauty of Tharu Heritage</h1>
+  <p>Explore traditional foods, clothing, crafts, and the timeless culture of Nepal's Tharu community.</p>
+  <a class="btn" href="#heritage">Explore Our Heritage</a><a class="btn o" href="#shop">Shop Traditional Products</a>
+</div></section>
+<div class="band"></div>
 
-<section id="about" class="dark"><div class="wrap">
-  <div class="head"><h2>About the Tharu</h2><p>The Tharu are the indigenous people of Nepal's Terai, with about 1.74 million people in the 2011 census.</p></div>
-  <div class="about">
-    <div><h3>Maghi</h3><p>The Tharu new year in January. Dhikri, pork, ghonghi, fish and rice drinks are shared with Maghauta dance.</p></div>
-    <div><h3>Dhikri</h3><p>A steamed rice-flour dish made with warm water and rice flour, shaped into rolls and steamed. Served with chutney, lentils or curry.</p></div>
-    <div><h3>Ghonghi</h3><p>Freshwater snails from rice fields, eaten especially in the paddy season.</p></div>
-    <div><h3>Festivals</h3><p>Atwari, Jitiya, Holi and Dashain are celebrated with food, songs and circle dances.</p></div>
-    <div><h3>Craft and silver</h3><p>Women weave baskets from grass and reed. Heavy silver ornaments are worn at festivals and weddings.</p></div>
+<section id="welcome"><div class="w"><div class="hd"><h2>Welcome to Tharu Dharohar</h2>
+<p>Tharu Dharohar is a digital platform dedicated to celebrating the rich culture, traditions, creativity, and heritage of the Tharu community. From traditional delicacies and beautiful attire to handmade crafts and cultural treasures, discover the beauty of our roots in one place.</p></div></div></section>
+
+<section id="foods" class="alt"><div class="w"><div class="hd"><h2>Traditional Foods</h2><p>Dhikri, ghonghi, fish, pork and rice drinks from the Terai kitchen. Click View Details for cultural notes and ingredients.</p></div>
+<div class="g" id="g-Foods"></div></div></section>
+
+<section id="clothing"><div class="w"><div class="hd"><h2>Traditional Clothing</h2><p>Lehenga, choliya, gunyu, dhoti and kotli.</p></div>
+<div class="note">Clothing styles, colours and patterns differ between Tharu regions and communities. No one design represents all Tharu people.</div>
+<div class="g" id="g-Clothing"></div></div></section>
+
+<section id="jewellery" class="alt"><div class="w"><div class="hd"><h2>Jewellery and Accessories</h2><p>Silver necklaces, bangles and ornaments worn at festivals and weddings.</p></div>
+<div class="g" id="g-Jewellery"></div></div></section>
+
+<section id="crafts"><div class="w"><div class="hd"><h2>Handicrafts and Traditional Art</h2><p>Baskets and household items woven by hand from grass, reed and other natural materials.</p></div>
+<div class="g" id="g-Handicrafts"></div></div></section>
+<div class="band"></div>
+
+<section id="heritage" class="alt"><div class="w">
+  <div class="hd"><h2>Cultural Heritage</h2><p>Lifestyle, festivals, stories and regional traditions. Practices vary between communities, so please confirm details with local elders.</p></div>
+  <h3 style="margin:10px 0 12px">Traditional lifestyle</h3><div class="g" id="g-life"></div>
+  <h3 style="margin:36px 0 12px">Festivals and celebrations</h3><div class="g" id="g-fest"></div>
+  <h3 style="margin:36px 0 12px">Stories of Tharu culture</h3><div class="g" id="g-story"></div>
+  <h3 style="margin:36px 0 12px">Regional collections</h3><div class="g" id="g-reg"></div>
+  <h3 style="margin:36px 0 8px">Tharu dictionary</h3>
+  <div class="tools"><input type="search" id="dq" placeholder="Search a word" aria-label="Search dictionary"></div>
+  <div class="tw"><table id="dict"><thead><tr><th>Word</th><th>Nepali</th><th>English</th></tr></thead><tbody></tbody></table></div>
+  <p class="small" style="margin-top:8px">Spellings and words vary by community. Please verify with Tharu speakers before publishing.</p>
+</div></section>
+
+<section id="shop"><div class="w">
+  <div class="hd"><h2>Shop</h2><p>Browse every product, add favourites to your wishlist and send your order on WhatsApp.</p></div>
+  <div class="note"><b>Demonstration only.</b> Prices are sample prices. This front-end page does not take real payments. Real online payment, order processing and stock management need a backend or a payment service.</div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search products" aria-label="Search products">
+    <select id="fc" aria-label="Category"><option value="">All categories</option><option>Foods</option><option>Clothing</option><option>Jewellery</option><option>Handicrafts</option></select>
+    <select id="so" aria-label="Sort"><option value="">Sort: default</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="az">Name A to Z</option></select>
+    <label><input type="checkbox" id="wo"> Wishlist only</label>
   </div>
+  <div class="g" id="g-shop"></div>
 </div></section>
-<div class="zig"></div>
 
-<section id="sec-food"><div class="wrap">
-  <div class="head"><h2>Food menu</h2><p>Tap a photo to enlarge it.</p></div>
-  <div class="tabs" id="tabs-food"></div><div class="menu" id="list-food"></div>
-</div></section>
-<div class="zig"></div>
+<section id="gifts" class="alt"><div class="w"><div class="hd"><h2>Cultural Gifts and Souvenirs</h2><p>Gift ideas built from the products above. Demonstration content: ask us to make a custom set.</p></div><div class="g" id="g-gift"></div></div></section>
 
-<section id="sec-cloth" class="soft"><div class="wrap">
-  <div class="head"><h2>Clothing</h2><p>Traditional dress for women and men.</p></div>
-  <div class="tabs" id="tabs-cloth"></div><div class="menu" id="list-cloth"></div>
-</div></section>
-<div class="zig"></div>
+<section id="artisans"><div class="w"><div class="hd"><h2>Meet Our Artisans</h2><p>Demonstration content. Replace with real artisan names, photos and locations.</p></div><div class="g" id="g-art"></div></div></section>
 
-<section id="sec-jewel"><div class="wrap">
-  <div class="head"><h2>Jewellery</h2><p>Silver ornaments worn for festivals and weddings.</p></div>
-  <div class="tabs" id="tabs-jewel"></div><div class="menu" id="list-jewel"></div>
-</div></section>
-<div class="zig"></div>
+<section id="about" class="alt"><div class="w"><div class="hd"><h2>Our Culture. Our Identity. Our Pride.</h2>
+<p>Tharu Dharohar is a space for preserving cultural heritage, supporting local producers, promoting traditional products, sharing cultural knowledge and connecting traditional craftsmanship with modern markets.</p></div></div></section>
 
-<section id="sec-craft" class="soft"><div class="wrap">
-  <div class="head"><h2>Handcrafted items</h2><p>Baskets and household items woven by hand.</p></div>
-  <div class="tabs" id="tabs-craft"></div><div class="menu" id="list-craft"></div>
-</div></section>
+<section id="contact"><div class="w"><div class="hd"><h2>Contact</h2><p>Placeholder details. This form is front-end only until you connect it to an email service.</p></div>
+<form class="fm" id="cf"><div><label for="cn">Full name</label><input id="cn" required></div>
+<div><label for="ce">Email</label><input id="ce" type="email" required></div>
+<div><label for="cp">Phone number</label><input id="cp" type="tel"></div>
+<div><label for="cs">Subject</label><input id="cs"></div>
+<div><label for="cm">Message</label><textarea id="cm" rows="4" required></textarea></div>
+<button class="btn" type="submit">Send message</button></form></div></section>
 </main>
 
-<div class="zig"></div>
-<footer><div class="wrap"><b>Tharu Cultural Foods</b>Slow-steamed, warmly shared.</div></footer>
+<div class="band"></div>
+<footer><div class="w"><div class="fg">
+  <div><h3>THARU DHAROHAR</h3><p>Our Culture. Our Identity. Our Pride.</p><p class="small" style="color:#bfb299">A digital home for Tharu food, clothing, crafts and heritage.</p></div>
+  <div><h3>Quick links</h3><a href="#about">About Us</a><a href="#heritage">Cultural Heritage</a><a href="#shop">Shop</a><a href="#contact">Contact</a></div>
+  <div><h3>Categories</h3><a class="fl" data-c="Foods">Foods</a><a class="fl" data-c="Clothing">Clothing</a><a class="fl" data-c="Jewellery">Jewellery</a><a class="fl" data-c="Handicrafts">Handicrafts</a></div>
+  <div><h3>Contact</h3><p>Phone: +977-XXXXXXXXXX (placeholder)<br>Email: info@example.com (placeholder)<br>Nepal</p>
+    <p><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">TikTok</a><a href="#">YouTube</a></p></div>
+  <div><h3>Newsletter</h3><form class="nw" id="nf"><input type="email" placeholder="Your email" aria-label="Email" required><button class="btn" type="submit">Join</button></form></div>
+</div><div class="cp">Copyright © 2026 THARU DHAROHAR. All Rights Reserved.</div></div></footer>
 
-<div id="veil"></div>
-<aside id="drawer" aria-label="Order list">
-  <div class="dh"><h3>Your order list</h3><button id="closeCart" aria-label="Close">×</button></div>
-  <div id="items"></div>
-  <div class="foot">
-    <input id="cname" placeholder="Your name">
-    <input id="caddr" placeholder="Phone and delivery address">
-    <button class="btn" id="send">Send order on WhatsApp</button>
+<div id="vl"></div>
+<aside id="dr" aria-label="Shopping cart">
+  <div class="dh"><h3>Your cart</h3><button class="ib" id="cx" aria-label="Close cart">✕</button></div>
+  <div class="db">
+    <div id="ci"></div>
+    <div class="tot"><span>Total (demo prices)</span><span id="tt">Rs 0</span></div>
+    <form class="fm" id="ck" style="max-width:none">
+      <div><label for="kn">Name</label><input id="kn" required></div>
+      <div><label for="kp">Phone number</label><input id="kp" type="tel" required></div>
+      <div><label for="ka">Address</label><input id="ka" required></div>
+      <div><label for="ke">Email</label><input id="ke" type="email"></div>
+      <button class="btn" type="submit">Order on WhatsApp</button>
+      <p class="small">This does not take payment. The seller confirms price and delivery by WhatsApp.</p>
+    </form>
   </div>
 </aside>
-<div id="toast"></div>
-
-<div id="modal" role="dialog" aria-modal="true"><div class="box"><button class="x" aria-label="Close">×</button>
-  <img id="mi" alt=""><div class="t"><h3 id="mt"></h3><p id="md"></p></div></div></div>
+<div id="md" role="dialog" aria-modal="true" aria-label="Product details"><div class="mb"><button class="x" aria-label="Close">×</button><div id="mc"></div></div></div>
+<div id="ts" role="status"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script>
-/* 1. Your WhatsApp number with country code, no + or spaces. */
-var PHONE = "9779800000000";
-
-/* 2. Put all photos in a folder named "images" next to this index.html.
-      f = photo file name, n = name, cat = filter group, k = short line, d = text in the enlarged view.
-      An item whose photo file is missing disappears from the menu. */
-var ITEMS = [
- {f:"tharu_thali.jpg",n:"Tharu Thali",type:"food",cat:"Platters",k:"A full Tharu meal on a brass plate with many side dishes",d:"A traditional Tharu thali served with fried fish, dhikri, curries and chutneys."},
- {f:"49997603_2287149954637398_6116677567224217600_n.jpg",n:"Dhikri Platter",type:"food",cat:"Platters",k:"Dhikri served with ghonghi, crab, meat and greens",d:"Steamed rice-flour dhikri on leaf plates with snails, crab, meat and greens."},
- {f:"Ghongi-Tharu-Cuisine.jpg",n:"Ghonghi",type:"food",cat:"Meat, fish and snail",k:"Freshwater snail curry",d:"Snails from rice fields cooked with garlic, ginger and chilli."},
- {f:"pork_meat.jpg",n:"Pork Meat",type:"food",cat:"Meat, fish and snail",k:"Spicy pork curry",d:"Pork pieces cooked slowly in a rich spiced gravy."},
- {f:"siddhra_machha.jpg",n:"Sidhara Machha",type:"food",cat:"Meat, fish and snail",k:"Fried dried fish with beaten rice and chutney",d:"Dried small fish fried until crisp, served with beaten rice and a spicy tomato chutney."},
- {f:"aaluko_achar.jpg",n:"Aaluko Achar",type:"food",cat:"Sides",k:"Spiced potato dish",d:"Potato cooked with spices, a favourite side with rice and dhikri."},
- {f:"jaand_ko_jhol.jpg",n:"Jaand ko Jhol",type:"food",cat:"Drinks",k:"Traditional fermented rice drink",d:"A creamy rice drink served in a metal bowl."},
- {f:"Tongba_at_Hot_Stimulating_Cafe-1024x666.jpg",n:"Jaand",type:"food",cat:"Drinks",k:"Fermented millet drink in a wooden mug with a straw",d:"Fermented millet drink served in a traditional mug with a bamboo straw."},
-
- {f:"lehanga.jpg",n:"Lehenga",type:"cloth",cat:"Women",k:"Gathered skirt with colourful borders and dupatta",d:"A lehenga with printed borders, bright patchwork and a matching dupatta."},
- {f:"1.jpg",n:"Lehenga Set with Net Dupatta",type:"cloth",cat:"Women",k:"White lehenga, black choliya and net dupatta",d:"A complete set with a black choliya, white lehenga with bold borders and a sheer dupatta."},
- {f:"choliya.jpg",n:"Choliya",type:"cloth",cat:"Women",k:"Black blouse with white and red trim",d:"A fitted choliya with decorative trim, worn with a lehenga."},
- {f:"gunyu_choli.jpg",n:"Gunyu and Choli",type:"cloth",cat:"Women",k:"White wrap-style gunyu with black choli",d:"A traditional gunyu worn with a choli, finished with silver jewellery and tassels."},
- {f:"dhoti.jpg",n:"Dhoti",type:"cloth",cat:"Men",k:"White lower wrap",d:"A white dhoti tied at the waist, comfortable for everyday and farm work."},
- {f:"aaskot.jpg",n:"Kotli (Aaskot)",type:"cloth",cat:"Men",k:"Waistcoat worn over a shirt",d:"A short waistcoat worn over a shirt, often with a cap for festivals."},
-
- {f:"images.jpg",n:"Silver Coin Necklace",type:"jewel",cat:"Necklaces",k:"Silver coins on a black cord",d:"A necklace of silver coins strung on a thick black cord."},
- {f:"images__1_.jpg",n:"Long Pendant Necklace",type:"jewel",cat:"Necklaces",k:"Silver necklace with a large crescent pendant",d:"A long silver necklace with woven panels and a large pendant with small bells."},
- {f:"images__2_.jpg",n:"Forehead Ornament",type:"jewel",cat:"Head ornaments",k:"Silver head piece with hanging chains",d:"A silver forehead ornament with chains and bells, tied behind the head."},
- {f:"images__3_.jpg",n:"Silver Bangles",type:"jewel",cat:"Bangles",k:"Heavy carved silver bangles",d:"Open silver bangles with carved patterns and curled ends."},
- {f:"images__4_.jpg",n:"Coin and Disc Ornaments",type:"jewel",cat:"Ornament sets",k:"Pair of ornaments with coins and discs",d:"A pair of ornaments with discs, coins and hanging pieces."},
- {f:"images__5_.jpg",n:"Silver Drop Ornaments",type:"jewel",cat:"Ornament sets",k:"Pair of ornaments with long chains and bells",d:"A pair of silver ornaments with a red stone, long chains and small bells."},
-
- {f:"dilya.jpg",n:"Dilya",type:"craft",cat:"Baskets",k:"Handwoven baskets and pots in many colours",d:"Baskets, pots and trays woven from grass and reed, dyed in bright colours."},
- {f:"dhakiya.jpg",n:"Dhakiya",type:"craft",cat:"Baskets",k:"Coiled grass basket with coloured patterns",d:"A large coiled basket used to carry and store grains and gifts."},
- {f:"deluwa.jpg",n:"Deluwa",type:"craft",cat:"Baskets",k:"Basket decorated with colourful beads and flowers",d:"A decorated basket trimmed with bright beads and flower shapes."},
- {f:"images__6_.jpg",n:"Decorated Red and Green Baskets",type:"craft",cat:"Baskets",k:"Baskets and trays for celebrations",d:"Red and green woven trays and baskets decorated with flowers and strings."},
- {f:"helka.jpg",n:"Helka",type:"craft",cat:"Household",k:"Large woven net frame and traditional tools",d:"A traditional household and fishing item made with a bent frame and netting."}
+var PHONE="9779800000000", SHOW_PRICES=true; /* your WhatsApp number, with country code, no + */
+/* Photos go in a folder named "images" beside this file. A missing photo shows a placeholder.
+   [id, name, category, photo file, DEMO price in Rs, description, cultural note, ingredients] */
+var P=[
+["dhikri","Dhikri","Foods","dhikri.jpg",250,"Traditional steamed rice flour food of the Tharu community.","Essential at the Maghi festival and also served at Dashain.","Rice flour and warm water."],
+["thali","Tharu Thali","Foods","tharu_thali.jpg",600,"A traditional thali with fried fish, dhikri, curries and chutneys.","A shared meal that shows the range of Tharu food.","Varies by family."],
+["platter","Tharu Food Platter","Foods","49997603_2287149954637398_6116677567224217600_n.jpg",550,"Leaf-plate platter with dhikri, snails, crab, meat and greens.","Festival-style foods served together.","Varies by family."],
+["ghonghi","Ghonghi","Foods","Ghongi-Tharu-Cuisine.jpg",450,"Traditional freshwater snail delicacy.","Eaten in the paddy season, when snails are plentiful. A signature Tharu dish.","Freshwater snails, spices and flaxseed in some recipes."],
+["pork","Pork Meat","Foods","pork_meat.jpg",650,"Spicy pork cooked in a rich gravy. Roasted pork sekuwa is also popular.","Pork is common at Maghi and weddings.","Pork and spices."],
+["sidhara","Sidhara Machha (Dried Fish)","Foods","siddhra_machha.jpg",400,"Dried small fish, fried and served with beaten rice and chutney.","Dried fish is well known in western Tharu cuisine.","Dried fish; chutney with tomato and chilli."],
+["chutni","Sukeko Maccha ko Chatni","Foods","maccha_chatni.jpg",350,"Traditional dried fish chutney.","A classic side for dhikri and rice.","Dried fish, chilli, garlic and tomato (varies)."],
+["achar","Aalu ko Achar","Foods","aaluko_achar.jpg",250,"Spiced potato dish served as a side.","A common side with rice and dhikri.","Potato and spices."],
+["chichar","Chichar","Foods","chichar.jpg",300,"Traditional Tharu rice-based food.","Prepared by steaming anadi rice.","Anadi rice."],
+["jhol","Jaand ko Jhol","Foods","jaand_ko_jhol.jpg",250,"Traditional rice-based drink served in a metal bowl.","Shared at gatherings.","Fermented rice."],
+["jaand","Jaand (Fermented Drink)","Foods","Tongba_at_Hot_Stimulating_Cafe-1024x666.jpg",300,"Fermented millet drink in a wooden mug with a bamboo straw.","Fermented drinks are part of rituals and gatherings. Licence rules apply to selling alcohol.","Fermented grain."],
+["lehanga","Tharu Lehenga","Clothing","lehanga.jpg",6500,"Gathered skirt with printed borders, patchwork and a matching dupatta.","Worn at festivals and weddings. Styles differ by region.","Cotton and printed fabric."],
+["set","Lehenga Set with Net Dupatta","Clothing","1.jpg",7500,"White lehenga with bold black borders, black choliya and a sheer dupatta.","A full festival set.","Cotton, net."],
+["choliya","Choliya (Blouse)","Clothing","choliya.jpg",2500,"Fitted black blouse with white and red trim.","Worn with the lehenga.","Cotton."],
+["gunyu","Gunyu and Choli","Clothing","gunyu_choli.jpg",5000,"White wrap-style gunyu with a black choli, worn with silver jewellery.","A traditional women's outfit seen in some communities.","Cotton."],
+["dhoti","Dhoti","Clothing","dhoti.jpg",1500,"White lower wrap tied at the waist.","Comfortable men's wear.","Cotton."],
+["kotli","Kotli (Waistcoat)","Clothing","aaskot.jpg",2800,"Waistcoat worn over a shirt, often with a cap.","Worn at festivals.","Wool blend."],
+["coin","Silver Coin Necklace","Jewellery","images.jpg",5500,"Silver coins on a thick black cord.","Silver ornaments are passed down in families.","Silver-tone coins."],
+["pend","Long Pendant Necklace","Jewellery","images__1_.jpg",9000,"Long silver necklace with woven panels and a large pendant with bells.","Worn for festivals and weddings.","Silver-tone metal."],
+["fore","Forehead Ornament","Jewellery","images__2_.jpg",4500,"Silver head piece with hanging chains and bells.","A hair and head accessory.","Silver-tone metal."],
+["bang","Silver Bangles","Jewellery","images__3_.jpg",6000,"Heavy open bangles with carved patterns and curled ends.","Handmade-style silver bangles.","Silver-tone metal."],
+["disc","Coin and Disc Ornaments","Jewellery","images__4_.jpg",8000,"Pair of ornaments with discs, coins and hanging pieces.","Traditional ornament set.","Metal and coins."],
+["drop","Silver Drop Ornaments","Jewellery","images__5_.jpg",3800,"Pair of ornaments with a red stone, long chains and small bells.","Decorative traditional accessories.","Silver-tone metal."],
+["dilya","Dilya","Handicrafts","dilya.jpg",1800,"Handwoven baskets, pots and trays in many colours.","Woven from grass and reed by hand.","Grass, reed and dye."],
+["dhakiya","Dhakiya","Handicrafts","dhakiya.jpg",1500,"Large coiled basket with coloured patterns.","Used to carry and store grains and gifts.","Grass and natural fibre."],
+["deluwa","Deluwa","Handicrafts","deluwa.jpg",1600,"Basket decorated with colourful beads and flower shapes.","A decorated craft for celebrations.","Woven fibre and beads."],
+["redgreen","Decorated Red and Green Baskets","Handicrafts","images__6_.jpg",2200,"Woven trays and baskets with flowers and strings.","Used for celebrations.","Woven fibre."],
+["helka","Helka","Handicrafts","helka.jpg",900,"Large woven net frame with traditional tools beside it.","A traditional household and fishing item.","Bamboo and netting."]
 ];
-var TYPES=["food","cloth","jewel","craft"];
-
-$(function(){
-  var cart={},filt={},ok=[],left=ITEMS.length;
-  var find=function(f){return ITEMS.filter(function(i){return i.f===f})[0]};
-  var src=function(i){return "images/"+encodeURIComponent(i.f)};
-
-  ITEMS.forEach(function(it){
-    var im=new Image();
-    im.onload=function(){ok.push(it);if(--left===0)build()};
-    im.onerror=function(){if(--left===0)build()};
-    im.src=src(it);
-  });
-
-  function build(){
-    ok.sort(function(a,b){return ITEMS.indexOf(a)-ITEMS.indexOf(b)});
-    TYPES.forEach(function(t){
-      var list=ok.filter(function(i){return i.type===t});
-      if(!list.length){$("#sec-"+t).hide().next(".zig").hide();$("#navlinks li[data-s='"+t+"']").hide();return}
-      filt[t]="all";
-      var cats=[];list.forEach(function(i){if(cats.indexOf(i.cat)<0)cats.push(i.cat)});
-      var $t=$("#tabs-"+t).empty();
-      if(cats.length>1){
-        $t.append('<button class="tab on" data-c="all">All</button>');
-        cats.forEach(function(c){$t.append($("<button class='tab'>").attr("data-c",c).text(c))});
-      }
-      draw(t);
-      $t.on("click",".tab",function(){filt[t]=$(this).data("c");$t.find(".tab").removeClass("on");$(this).addClass("on");draw(t)});
-    });
-    if(!ok.length)$("#list-food").html("<p>Photos not found. Put them in an images folder next to this file.</p>");
-  }
-  function draw(t){
-    var $l=$("#list-"+t).empty();
-    ok.filter(function(i){return i.type===t&&(filt[t]==="all"||i.cat===filt[t])}).forEach(function(i){
-      var img=$('<img loading="lazy" title="Click to enlarge">').attr({src:src(i),alt:i.n,"data-f":i.f});
-      var info=$("<div>").append($("<small>").text(i.cat),$("<h3>").text(i.n),$("<p>").text(i.k));
-      var btn=$('<button class="add">Add to order list</button>').attr("data-f",i.f);
-      $l.append($('<div class="row">').append(img,info,btn));
-    });
-  }
-
-  $(document).on("click","img[data-f]",function(){
-    var i=find($(this).data("f"));if(!i)return;
-    $("#mi").attr({src:src(i),alt:i.n});$("#mt").text(i.n);$("#md").text(i.d);$("#modal").addClass("open");
-  });
-  $("#modal").on("click",function(e){if(e.target===this||$(e.target).hasClass("x"))$(this).removeClass("open")});
-
-  try{cart=JSON.parse(localStorage.getItem("tcf-order")||"{}")}catch(e){cart={}}
-  function save(){try{localStorage.setItem("tcf-order",JSON.stringify(cart))}catch(e){}}
-  function drawCart(){
-    var $l=$("#items").empty(),n=0;
-    $.each(cart,function(f,q){
-      var i=find(f);if(!i||q<1)return;n+=q;
-      $l.append($('<div class="ci">').append(
-        $("<div>").append($("<b>").text(i.n),$("<br>"),$("<small>").text(i.cat)),
-        $('<span class="qty">').attr("data-f",f).append('<button data-d="-1">−</button>',$("<span>").text(q),'<button data-d="1">+</button>')));
-    });
-    if(!n)$l.append("<p style='padding:20px 0;color:#4a4739'>Your order list is empty.</p>");
-    $("#cc").text(n);save();
-  }
-  function toast(m){$("#toast").stop(true,true).text(m).fadeIn(150).delay(1200).fadeOut(250)}
-  $(document).on("click",".add",function(){
-    var f=$(this).data("f");cart[f]=(cart[f]||0)+1;drawCart();toast(find(f).n+" added");
-  });
-  $("#items").on("click",".qty button",function(){
-    var f=$(this).parent().data("f");cart[f]=Math.max(0,(cart[f]||0)+Number($(this).data("d")));
-    if(!cart[f])delete cart[f];drawCart();
-  });
-  function open(o){$("#drawer").toggleClass("open",o);$("#veil").toggleClass("on",o)}
-  $("#cartBtn").on("click",function(){open(true)});
-  $("#closeCart,#veil").on("click",function(){open(false)});
-  $(document).on("keydown",function(e){if(e.key==="Escape"){open(false);$("#modal").removeClass("open")}});
-  $("#send").on("click",function(){
-    var lines=[];
-    $.each(cart,function(f,q){var i=find(f);if(i&&q>0)lines.push("- "+i.n+" x"+q)});
-    if(!lines.length){toast("Add something to your order list first");return}
-    var msg="Hello! I would like to order:\n"+lines.join("\n")+"\nName: "+($("#cname").val()||"-")+"\nPhone and address: "+($("#caddr").val()||"-")+"\nPlease tell me the price and delivery time.";
-    window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg),"_blank");
-  });
-  drawCart();
-});
-</script>
-</body>
-</html>
+var LIFE=[["Badghar","The traditional village headman who leads community decisions. The role and name vary by region."],["Kitchen utensils","Brass plates, bowls and clay pots used for everyday and festival meals."],["Farming tools","Tools for rice farming and fishing in the Terai."],["Household tools","Winnowing trays, baskets and woven items for daily work."],["Storage items","Handmade storage containers for grain and household goods."],["Village homes","Mud-wall houses with painted patterns, built for Terai weather."]];
+var FEST=[["Maghi","The Tharu new year in mid-January and the grandest festival. Families share dhikri, pork, fish and rice drinks."],["Jitiya","Mothers fast for the wellbeing of their children."],["Atwari","Celebrated in the month of Bhadra with family and farming rituals."],["Sakhiya dance","A community circle dance performed at festivals."],["Traditional songs","Songs and dances such as Maghauta accompany celebrations."],["Weddings","Communal feasting with dhikri, fish curry and pork."],["Ceremonies","Village rituals and celebrations that differ by community."]];
+var STORY=[["History and identity","The Tharu are indigenous to the Terai of southern Nepal and northern India and are recognised as an official nationality in Nepal. The 2011 census counted 1,737,470 Tharu people, 6.6% of Nepal."],["Occupations","Traditionally farming, fishing and gathering from forest and river. Livelihoods vary today."],["Food culture","Rice-based foods like dhikri and chichar, snails, fish and pork at festivals."],["Clothing","Lehenga, choliya, gunyu, dhoti and kotli. Styles differ by region."],["Art and craft","Women weave baskets from grass and reed and paint patterns on mud walls."],["Language","Several Tharu languages exist, including Dangaura and Kochila."]];
+var REG=[["Dangaura Tharu","Dang and Deukhuri valleys in the west. Ghonghi curry and sidhara are known in Dang, Bardiya and Kailali."],["Rana Tharu","Mostly in the far west, in Kailali and Kanchanpur."],["Kochila Tharu","Eastern and central Nepal, with about 250,000 speakers."],["Kathariya Tharu","Mostly in Kailali district."],["Other communities","Many more Tharu communities exist. Add local details with community help."]];
+var ART=[["Demo Basket Weavers Group","Dhakiya, dilya and decorated baskets. Terai, Nepal (demo)."],["Demo Silver Workshop","Traditional-style silver ornaments (demo)."],["Demo Tailoring Studio","Lehenga, choliya and kotli (demo)."]];
+var GIFT=[["Basket Gift Set","A set of small woven baskets (demo)."],["Wedding Gift Hamper","Handmade items and traditional decor (demo)."],["Silver Accessory Gift","Ornaments in a gift box (demo)."],["Tharu Home Decor","Woven decor and wall
