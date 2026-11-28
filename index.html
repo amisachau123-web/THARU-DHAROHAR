@@ -1,422 +1,1033 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tharu Cultural Foods</title>
-
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<!-- CSS -->
+<meta name="description" content="Food, clothing, jewellery, crafts and festivals of the Tharu people of Nepal.">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
+:root {
+  --sal: #12301f;
+  --sal2: #1c4530;
+  --rice: #f4f1e8;
+  --paper: #ffffff;
+  --gold: #e0a512;
+  --chili: #b8321f;
+  --ink: #1b1a17;
+  --muted: #4a4739;
+  --d: 'Rozha One', Georgia, serif;
+  --b: 'Mukta', 'Segoe UI', system-ui, sans-serif;
+}
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Poppins', sans-serif;
-    scroll-behavior: smooth;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-
+html {
+  scroll-behavior: smooth;
+}
 body {
-    background: #fffaf0;
-    color: #333;
+  font-family: var(--b);
+  background: var(--rice);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 17px;
 }
-
-header {
-    background: #17452f;
-    color: white;
-    padding: 18px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
 }
-
-.logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    color: #f5c76b;
-    font-weight: bold;
+.wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 22px;
 }
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 25px;
-    font-size: 14px;
+h1, h2, h3 {
+  font-family: var(--d);
+  font-weight: 400;
+  line-height: 1.15;
 }
-
-nav a:hover {
-    color: #f5c76b;
-}
-
-.hero {
-    min-height: 550px;
-    background: linear-gradient(
-        rgba(0,0,0,.55),
-        rgba(0,0,0,.55)
-    ),
-    url('https://images.unsplash.com/photo-1547592180-85f173990554?w=1500')
-    center/cover;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    color: white;
-    padding: 30px;
-}
-
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 55px;
-    color: #f5c76b;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    font-size: 17px;
-    max-width: 650px;
-    margin: auto;
-    line-height: 1.8;
-}
-
-.btn {
-    display: inline-block;
-    background: #c56a37;
-    color: white;
-    padding: 13px 28px;
-    margin-top: 25px;
-    border-radius: 30px;
-    text-decoration: none;
-    transition: .3s;
-}
-
-.btn:hover {
-    background: #e09a50;
-    transform: translateY(-3px);
-}
-
 section {
-    padding: 70px 8%;
+  padding: 80px 0;
 }
 
-.section-title {
-    text-align: center;
-    margin-bottom: 40px;
+/* Decorative borders inspired by Tharu wall art */
+.zig {
+  height: 16px;
+  background-color: var(--chili);
+  background-image:
+    linear-gradient(135deg, var(--gold) 25%, transparent 25%),
+    linear-gradient(225deg, var(--gold) 25%, transparent 25%),
+    linear-gradient(315deg, var(--gold) 25%, transparent 25%),
+    linear-gradient(45deg, var(--gold) 25%, transparent 25%);
+  background-size: 16px 16px;
+  background-position: -8px 0, -8px 0, 0 0, 0 0;
+}
+.dots {
+  background-image: radial-gradient(rgba(224, 165, 18, .25) 2px, transparent 2.5px);
+  background-size: 26px 26px;
 }
 
-.section-title h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 38px;
-    color: #17452f;
-    margin-bottom: 12px;
+/* Header */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--sal);
+  color: var(--rice);
+  box-shadow: 0 2px 0 var(--gold);
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 62px;
+}
+.logo {
+  font-family: var(--d);
+  font-size: 1.3rem;
+  text-decoration: none;
+  color: var(--gold);
+}
+nav ul {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+}
+nav ul a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 600;
+  font-size: .93rem;
+  border-bottom: 2px solid transparent;
+  padding: 4px 0;
+}
+nav ul a:hover,
+nav ul a.on {
+  border-color: var(--gold);
+}
+#burger {
+  display: none;
+  background: none;
+  border: 2px solid var(--gold);
+  color: var(--gold);
+  padding: 4px 11px;
+  font-size: 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-.section-title p {
-    color: #777;
+/* Hero */
+.hero {
+  background: var(--sal);
+  color: var(--rice);
+  padding: 96px 0 80px;
+}
+.hero h1 {
+  font-size: clamp(2.6rem, 7vw, 5.2rem);
+}
+.slogan {
+  font-family: var(--d);
+  color: var(--gold);
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+  margin-top: 14px;
+}
+.hero p {
+  max-width: 60ch;
+  margin: 18px 0 26px;
+  font-size: 1.08rem;
+  color: #d9dfd0;
+}
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 700;
+  padding: 12px 26px;
+  border-radius: 999px;
+  text-decoration: none;
+  border: 0;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #f1b92b;
+}
+.btn.ghost {
+  background: transparent;
+  color: var(--rice);
+  border: 2px solid var(--rice);
+  margin-left: 10px;
+}
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 36px;
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(244, 241, 232, .25);
+}
+.stats b {
+  display: block;
+  font-family: var(--d);
+  font-weight: 400;
+  font-size: 2rem;
+  color: var(--gold);
+}
+.stats span {
+  font-size: .92rem;
+  color: #cfd8c6;
 }
 
-.food-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+/* Headings */
+.head {
+  max-width: 680px;
+  margin-bottom: 32px;
+}
+.head h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: var(--sal);
+}
+.head p {
+  margin-top: 10px;
+  color: var(--muted);
+}
+.dark {
+  background: var(--sal);
+  color: var(--rice);
+}
+.dark .head h2 {
+  color: var(--gold);
+}
+.dark .head p {
+  color: #cfd8c6;
+}
+.soft {
+  background: #e9e4d3;
 }
 
-.food-card {
-    background: white;
-    border-radius: 15px;
-    overflow: hidden;
-    box-shadow: 0 5px 20px rgba(0,0,0,.10);
-    transition: .3s;
+/* Gallery */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+.tab {
+  font: 600 .95rem var(--b);
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 2px solid var(--sal);
+  background: transparent;
+  color: var(--sal);
+  cursor: pointer;
+}
+.tab.on,
+.tab:hover {
+  background: var(--sal);
+  color: var(--gold);
+}
+.dark .tab {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.dark .tab.on,
+.dark .tab:hover {
+  background: var(--gold);
+  color: var(--ink);
+}
+.search {
+  width: 100%;
+  max-width: 360px;
+  padding: 10px 16px;
+  border: 2px solid var(--sal);
+  border-radius: 999px;
+  font: inherit;
+  margin-bottom: 20px;
+  background: var(--paper);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+.card {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 4px 22px 4px 22px;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  box-shadow: 5px 5px 0 var(--gold);
+  transition: transform .2s, box-shadow .2s;
+  padding: 0;
+}
+.card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 var(--chili);
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  background: #ddd;
+}
+.card div {
+  padding: 14px 18px 18px;
+}
+.card h3 {
+  font-size: 1.25rem;
+  color: var(--sal);
+}
+.card small {
+  color: var(--chili);
+  font-weight: 700;
+}
+.card p {
+  font-size: .93rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+#status {
+  padding: 30px;
+  text-align: center;
+  color: var(--muted);
 }
 
-.food-card:hover {
-    transform: translateY(-8px);
+/* About and facts */
+.two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+  align-items: start;
+}
+.facts li {
+  list-style: none;
+  padding: 12px 0;
+  border-top: 1px dashed #b9b196;
+}
+.facts li:first-child {
+  border-top: 0;
+}
+.facts b {
+  color: var(--sal);
+}
+.groups {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.groups div {
+  background: var(--paper);
+  border-left: 6px solid var(--gold);
+  padding: 14px 16px;
+  border-radius: 0 12px 12px 0;
+}
+.groups h3 {
+  font-size: 1.1rem;
+  color: var(--sal);
+}
+.groups p {
+  font-size: .9rem;
+  color: var(--muted);
 }
 
-.food-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
+/* Recipe */
+.steps {
+  counter-reset: s;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+.steps li {
+  counter-increment: s;
+  background: var(--sal2);
+  border-radius: 14px;
+  padding: 16px 20px 16px 64px;
+  position: relative;
+  color: #e3e9dc;
+}
+.steps li::before {
+  content: counter(s);
+  position: absolute;
+  left: 16px;
+  top: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--ink);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+.serve {
+  margin-top: 18px;
+  padding: 16px 20px;
+  border: 2px dashed var(--gold);
+  border-radius: 12px;
+  color: #e3e9dc;
 }
 
-.food-info {
-    padding: 20px;
+/* Festivals */
+.fest-box {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 6px 26px 6px 26px;
+  padding: 28px;
+  box-shadow: 6px 6px 0 var(--gold);
+  min-height: 170px;
+}
+.fest-box h3 {
+  color: var(--sal);
+  font-size: 1.7rem;
+}
+.fest-box em {
+  font-style: normal;
+  color: var(--chili);
+  font-weight: 700;
+}
+.fest-box p {
+  margin-top: 8px;
+  max-width: 70ch;
 }
 
-.food-info h3 {
-    color: #17452f;
-    font-family: 'Playfair Display', serif;
-    font-size: 23px;
-    margin-bottom: 10px;
+/* Timeline of the year */
+.year {
+  position: relative;
+  padding-left: 28px;
+  border-left: 4px solid var(--gold);
+  display: grid;
+  gap: 22px;
+}
+.year div::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  width: 20px;
+  height: 20px;
+  background: var(--chili);
+  border: 3px solid var(--sal);
+  border-radius: 50%;
+}
+.year h3 {
+  color: var(--gold);
+  font-size: 1.2rem;
+}
+.year p {
+  color: #d3dccb;
+  font-size: .95rem;
 }
 
-.food-info p {
-    font-size: 13px;
-    color: #777;
-    line-height: 1.7;
+/* FAQ */
+.faq details {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+}
+.faq summary {
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--sal);
+}
+.faq p {
+  margin-top: 8px;
+  color: var(--muted);
 }
 
-.about {
-    background: #f0e8d8;
-    text-align: center;
+/* Quiz */
+.quiz {
+  max-width: 680px;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 6px 26px 6px 26px;
+  padding: 28px;
+  box-shadow: 6px 6px 0 var(--gold);
+}
+.quiz h3 {
+  color: var(--sal);
+  margin-bottom: 14px;
+  font-size: 1.4rem;
+}
+.opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border: 2px solid var(--sal);
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+}
+.opt:hover {
+  background: #f1ecd9;
+}
+.opt.ok {
+  background: #cfe8d2;
+  border-color: #2f7d3b;
+}
+.opt.no {
+  background: #f3cfc9;
+  border-color: var(--chili);
+}
+.qmeta {
+  color: var(--muted);
+  font-size: .9rem;
+  margin-top: 8px;
 }
 
-.about p {
-    max-width: 800px;
-    margin: auto;
-    line-height: 1.9;
-    color: #555;
+/* Modal */
+#modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 20, 14, .82);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 100;
+}
+#modal.open {
+  display: flex;
+}
+.box {
+  background: var(--rice);
+  max-width: 640px;
+  width: 100%;
+  max-height: 92vh;
+  overflow: auto;
+  border: 4px solid var(--gold);
+  border-radius: 6px 28px 6px 28px;
+  position: relative;
+}
+.box img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  display: block;
+}
+.box .t {
+  padding: 22px 28px 28px;
+}
+.box h3 {
+  font-size: 1.8rem;
+  color: var(--sal);
+}
+.box .k {
+  color: var(--chili);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.box .cr {
+  margin-top: 14px;
+  font-size: .8rem;
+  color: #6b6858;
+  border-top: 1px dashed #bbb;
+  padding-top: 10px;
+}
+.box .cr a {
+  color: var(--chili);
+}
+.x {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  background: var(--rice);
+  border: 0;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 1.6rem;
+  cursor: pointer;
 }
 
-.contact {
-    text-align: center;
+/* Back to top and footer */
+#top-btn {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid var(--ink);
+  background: var(--gold);
+  font-size: 1.3rem;
+  cursor: pointer;
+  z-index: 60;
 }
-
 footer {
-    background: #17452f;
-    color: white;
-    text-align: center;
-    padding: 25px;
+  background: var(--ink);
+  color: #c9c5b6;
+  padding: 38px 0;
+  text-align: center;
+  font-size: .92rem;
+}
+footer b {
+  color: var(--gold);
+  font-family: var(--d);
+  font-weight: 400;
+  font-size: 1.4rem;
+  display: block;
+  margin-bottom: 6px;
 }
 
-footer span {
-    color: #f5c76b;
+@media (max-width: 820px) {
+  #burger {
+    display: block;
+  }
+  nav ul {
+    display: none;
+    position: absolute;
+    top: 62px;
+    left: 0;
+    right: 0;
+    background: var(--sal);
+    flex-direction: column;
+    padding: 16px 22px;
+  }
+  nav ul.open {
+    display: flex;
+  }
+  section {
+    padding: 56px 0;
+  }
+  .two {
+    grid-template-columns: 1fr;
+  }
+  .groups {
+    grid-template-columns: 1fr;
+  }
 }
-
-@media(max-width: 768px) {
-    header {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    nav a {
-        margin: 8px;
-        font-size: 12px;
-    }
-
-    .hero h1 {
-        font-size: 36px;
-    }
-
-    .food-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media(max-width: 500px) {
-    .food-grid {
-        grid-template-columns: 1fr;
-    }
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
 }
 </style>
 </head>
-
 <body>
 
-<!-- HEADER -->
 <header>
-    <div class="logo">Tharu Cultural Foods</div>
-
+  <div class="wrap">
     <nav>
-        <a href="#home">Home</a>
-        <a href="#foods">Our Foods</a>
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact</a>
+      <a class="logo" href="#top">Tharu Cultural Foods</a>
+      <button id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+      <ul id="menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#recipe">Dhikri</a></li>
+        <li><a href="#festivals">Festivals</a></li>
+        <li><a href="#year">Tharu Year</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
     </nav>
+  </div>
 </header>
 
-<!-- HOME -->
-<div class="hero" id="home">
-    <div>
-        <h1>Welcome to Tharu Cultural Foods</h1>
+<main id="top">
 
-        <p>
-            Discover the authentic taste of Tharu culture.
-            Enjoy traditional foods, local spices and
-            delicious recipes from the heart of Nepal's Terai.
-        </p>
-
-        <a href="#foods" class="btn">Explore Our Foods</a>
+  <div class="hero dots">
+    <div class="wrap">
+      <h1>Tharu Cultural Foods</h1>
+      <div class="slogan">Slow-steamed, warmly shared: the Terai on a plate.</div>
+      <p>The Tharu are the indigenous people of Nepal's Terai. Explore their steamed dhikri, river-snail ghonghi, fermented drinks, woven baskets, silver jewellery and festival clothing, each with its photo.</p>
+      <a class="btn" href="#gallery">Explore the gallery</a>
+      <a class="btn ghost" href="#quiz">Take the quiz</a>
+      <div class="stats">
+        <div><b class="count" data-to="1737470">0</b><span>Tharu people in Nepal (2011 census)</span></div>
+        <div><b class="count" data-to="27">0</b><span>items in this guide</span></div>
+        <div><b>Maghi</b><span>the Tharu new year, in January</span></div>
+      </div>
     </div>
-</div>
+  </div>
+  <div class="zig"></div>
 
-<!-- FOOD MENU -->
-<section id="foods">
-
-    <div class="section-title">
-        <h2>Our Traditional Foods</h2>
-        <p>Experience the delicious taste of Tharu culture.</p>
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap two">
+      <div>
+        <div class="head">
+          <h2>Who are the Tharu?</h2>
+          <p>The Tharu are an ethnic group indigenous to the Terai, the southern plains of Nepal, and also live in northern India. They are recognised as an official nationality by the Government of Nepal.</p>
+        </div>
+        <ul class="facts">
+          <li><b>Home:</b> Dang, Bardiya, Banke, Kailali, Kanchanpur, Chitwan and other Terai districts.</li>
+          <li><b>Population:</b> about 1.74 million in the 2011 census, 6.6% of Nepal's people.</li>
+          <li><b>Livelihood:</b> farming, fishing and gathering from forest and river.</li>
+          <li><b>Language:</b> several Tharu languages, such as Dangaura and Kochila.</li>
+        </ul>
+      </div>
+      <div class="groups">
+        <div><h3>Rana Tharu</h3><p>Mostly in far western Kailali and Kanchanpur.</p></div>
+        <div><h3>Dangaura Tharu</h3><p>Dang and Deukhuri valleys in the west.</p></div>
+        <div><h3>Kathariya Tharu</h3><p>Mostly in Kailali district.</p></div>
+        <div><h3>Kochila Tharu</h3><p>Eastern and central Nepal.</p></div>
+      </div>
     </div>
+  </section>
+  <div class="zig"></div>
 
-    <div class="food-grid">
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?w=600" alt="Dhikri">
-            <div class="food-info">
-                <h3>Dhikri</h3>
-                <p>Traditional steamed rice flour delicacy
-                prepared especially during festivals.</p>
-            </div>
-        </div>
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=600" alt="Fish chutney">
-            <div class="food-info">
-                <h3>Sukeko Maccha ko Chatni</h3>
-                <p>Delicious dried fish chutney mixed with
-                chilli and traditional spices.</p>
-            </div>
-        </div>
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600" alt="Potato pickle">
-            <div class="food-info">
-                <h3>Aaluko Achar</h3>
-                <p>Spicy and tangy potato pickle prepared
-                with local spices.</p>
-            </div>
-        </div>
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=600" alt="Pork sekuwa">
-            <div class="food-info">
-                <h3>Pork Meat Sekuwa</h3>
-                <p>Juicy pork pieces marinated with spices
-                and grilled to perfection.</p>
-            </div>
-        </div>
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=600" alt="Ghonghi">
-            <div class="food-info">
-                <h3>Ghonghi</h3>
-                <p>Traditional freshwater snail delicacy
-                cooked with aromatic spices.</p>
-            </div>
-        </div>
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600" alt="Musa ko masu">
-            <div class="food-info">
-                <h3>Musa ko Masu</h3>
-                <p>A distinctive traditional meat dish
-                enjoyed in some Tharu communities.</p>
-            </div>
-        </div>
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600" alt="Tomato chutney">
-            <div class="food-info">
-                <h3>Tomato Chutney</h3>
-                <p>Fresh tomato chutney mixed with garlic,
-                chilli and herbs.</p>
-            </div>
-        </div>
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1563246200-7f9f1a9f3c2d?w=600" alt="Bagiya">
-            <div class="food-info">
-                <h3>Bagiya</h3>
-                <p>Traditional rice flour dumplings
-                enjoyed during special occasions.</p>
-            </div>
-        </div>
-
-        <div class="food-card">
-            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600" alt="Rice and vegetables">
-            <div class="food-info">
-                <h3>Local Saag & Bhat</h3>
-                <p>Traditional rice served with fresh
-                seasonal green vegetables.</p>
-            </div>
-        </div>
-
+  <!-- GALLERY -->
+  <section id="gallery" class="soft">
+    <div class="wrap">
+      <div class="head">
+        <h2>Food, clothing, jewellery and crafts</h2>
+        <p>Photos are loaded from Wikimedia Commons or from your own images folder. An item with no photo is left out of the menu. Click a card for details and the photo credit.</p>
+      </div>
+      <input class="search" id="search" type="search" placeholder="Search items, e.g. dhikri" aria-label="Search items">
+      <div class="tabs" id="tabs"></div>
+      <div id="status">Searching for photos…</div>
+      <div class="grid" id="grid"></div>
     </div>
-</section>
+  </section>
+  <div class="zig"></div>
 
-<!-- ABOUT -->
-<section class="about" id="about">
-
-    <div class="section-title">
-        <h2>About Tharu Culture</h2>
+  <!-- RECIPE -->
+  <section id="recipe" class="dark dots">
+    <div class="wrap">
+      <div class="head">
+        <h2>How dhikri is made</h2>
+        <p>Dhikri has just one main ingredient: rice flour. Click a step to mark it done.</p>
+      </div>
+      <ol class="steps" id="steps">
+        <li>Mix rice flour with warm water and knead into a smooth dough.</li>
+        <li>Shape the dough by hand into sausage-like rolls.</li>
+        <li>Place the rolls over a cotton cloth in a steamer.</li>
+        <li>Steam until the dhikri is cooked through and firm but soft.</li>
+        <li>Slice or break into pieces and serve while warm.</li>
+      </ol>
+      <div class="serve"><b>Serve with:</b> spicy pickles, lentil soup, vegetable curry, sukeko maccha ko chatni or aaluko achar.</div>
     </div>
+  </section>
+  <div class="zig"></div>
 
-    <p>
-        Tharu culture is one of the beautiful cultural heritages
-        of Nepal. Traditional Tharu foods reflect the lifestyle,
-        agricultural practices, local ingredients and traditions
-        of the Terai region. Every dish has its own story and
-        cultural importance. Our aim is to introduce and preserve
-        these traditional flavours for future generations.
-    </p>
-
-</section>
-
-<!-- CONTACT -->
-<section class="contact" id="contact">
-
-    <div class="section-title">
-        <h2>Visit Our Food World</h2>
-        <p>Come and experience the authentic taste of Tharu culture!</p>
-
-        <a href="mailto:hello@tharuculturalfoods.com" class="btn">
-            Contact Us
-        </a>
+  <!-- FESTIVALS -->
+  <section id="festivals">
+    <div class="wrap">
+      <div class="head">
+        <h2>Festivals and traditions</h2>
+        <p>Choose a festival to learn how food and community come together.</p>
+      </div>
+      <div class="tabs" id="ftabs"></div>
+      <div class="fest-box" id="fbox"></div>
     </div>
+  </section>
+  <div class="zig"></div>
 
-</section>
+  <!-- YEAR -->
+  <section id="year" class="dark">
+    <div class="wrap">
+      <div class="head">
+        <h2>A Tharu year, season by season</h2>
+        <p>Farming, festivals and food follow the Terai seasons.</p>
+      </div>
+      <div class="year">
+        <div><h3>Magh (January)</h3><p>Maghi, the new year. Families feast on dhikri, pork, fish and rice drinks.</p></div>
+        <div><h3>Spring</h3><p>Holi is celebrated with songs and dance. Wild greens and fish are common foods.</p></div>
+        <div><h3>Monsoon (paddy season)</h3><p>Rice is planted. Snails for ghonghi are abundant in rivers and paddy fields.</p></div>
+        <div><h3>Bhadra</h3><p>Atwari and Jitiya are observed with fasting and family rituals.</p></div>
+        <div><h3>Autumn</h3><p>Dashain brings dhikri and family gatherings; the rice harvest follows.</p></div>
+      </div>
+    </div>
+  </section>
+  <div class="zig"></div>
 
-<!-- FOOTER -->
+  <!-- QUIZ -->
+  <section id="quiz">
+    <div class="wrap">
+      <div class="head">
+        <h2>Test your knowledge</h2>
+        <p>Five quick questions about the Tharu table.</p>
+      </div>
+      <div class="quiz" id="qbox"></div>
+    </div>
+  </section>
+  <div class="zig"></div>
+
+  <!-- FAQ -->
+  <section id="faq" class="soft">
+    <div class="wrap">
+      <div class="head"><h2>Questions and answers</h2></div>
+      <div class="faq">
+        <details><summary>Is dhikri sweet or savoury?</summary><p>Plain dhikri is neutral and eaten with savoury sides. Sweet versions are soaked in milk or mixed with dry fruits.</p></details>
+        <details><summary>When is ghonghi eaten?</summary><p>Mostly in the paddy season, when snails are plentiful in rivers and fields. It is eaten by sucking the snail from its shell.</p></details>
+        <details><summary>What is sidhara?</summary><p>A dried fish preparation, often pounded into a chutney. It is well known in western Tharu cuisine.</p></details>
+        <details><summary>Do all Tharu communities dress the same?</summary><p>No. Clothing, jewellery and food differ by region and sub-group. Ask local elders and community members for details.</p></details>
+        <details><summary>Where do the photos come from?</summary><p>They load from Wikimedia Commons when you open the page, and each card shows the photographer and licence.</p></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+<div class="zig"></div>
 <footer>
-    <p>
-        © 2026 <span>Tharu Cultural Foods</span>.
-        All Rights Reserved.
-    </p>
-
-    <p>Made with ❤️ to celebrate Tharu culture.</p>
+  <div class="wrap">
+    <b>Tharu Cultural Foods</b>
+    Slow-steamed, warmly shared. Photos belong to their photographers; credits are shown on each card. Practices vary by region and family.
+  </div>
 </footer>
 
-<!-- JQUERY -->
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<button id="top-btn" aria-label="Back to top">↑</button>
 
+<div id="modal" role="dialog" aria-modal="true">
+  <div class="box">
+    <button class="x" aria-label="Close">×</button>
+    <img id="mi" alt="">
+    <div class="t">
+      <h3 id="mt"></h3>
+      <div class="k" id="mk"></div>
+      <p id="md"></p>
+      <div class="cr" id="mc"></div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script>
-$(document).ready(function() {
+/* Each item: key (file name in images/), q (Wikimedia Commons search), m (word that must appear in the file name).
+   A photo at images/<key>.jpg|png|webp is used first. Items with no photo are hidden. */
+var ITEMS = [
+ {key:"sada-dhikri",n:"Sada Dhikri",cat:"Dhikri",q:"dhikri",m:["dhikri"],k:"Plain steamed rice-flour dhikri",d:"Rice flour dough shaped by hand and steamed. Eaten with chutney, lentils or curry, and essential at Maghi."},
+ {key:"dudh-dhikri",n:"Dudhma Muchheko Guliyo Dhikri",cat:"Dhikri",q:"dhikri milk",m:["dhikri"],k:"Sweet dhikri soaked in milk",d:"Dhikri crushed into milk and sweetened, a soft dish favoured by children."},
+ {key:"dryfruit-dhikri",n:"Dry Fruit Mix Dhikri",cat:"Dhikri",q:"dhikri dry fruit",m:["dhikri"],k:"Dhikri with nuts and raisins",d:"A richer festival version mixed with dry fruits, sesame and ghee."},
+ {key:"bagiya",n:"Bagiya",cat:"Dhikri",q:"bagiya",m:["bagiya"],k:"Flat pointed rice dumpling",d:"A relative of dhikri, steamed and sometimes filled with lentils or sweet mixtures."},
+ {key:"maccha-chatni",n:"Sukeko Maccha ko Chatni",cat:"Food",q:"sidhara dried fish chutney nepal",m:["sidhara","dried fish","chutney"],k:"Dried fish chutney",d:"Sun-dried small fish pounded or fried with chilli, garlic and tomato. Often called sidhara in the west."},
+ {key:"aaluko-achar",n:"Aaluko Achar",cat:"Food",q:"aloo achar nepal",m:["aloo","aalu","achar","potato"],k:"Potato pickle",d:"Boiled potato tossed with sesame, chilli, lemon and mustard oil."},
+ {key:"pork-sekuwa",n:"Pork Meat and Sekuwa",cat:"Food",q:"sekuwa nepal",m:["sekuwa","pork"],k:"Curried and roasted pork",d:"Pork cooked as curry or roasted over fire as sekuwa, a feast favourite."},
+ {key:"ghonghi",n:"Ghonghi",cat:"Food",q:"ghonghi",m:["ghonghi","ghongi","snail"],k:"Freshwater snail curry",d:"Snails from rice fields, boiled and cooked with garlic, ginger and chilli. Eaten by sucking the snail from its shell."},
+ {key:"musa-masu",n:"Musa ko Masu",cat:"Food",q:"rat meat nepal",m:["rat","musa"],k:"Field rat meat",d:"A traditional food among some Tharu communities, cooked as a spicy dry curry."},
+ {key:"musa-chatni",n:"Musa ko Chatni",cat:"Food",q:"musa chutney nepal",m:["musa"],k:"Spicy chutney",d:"A pounded chutney with chilli and garlic served with rice."},
+ {key:"jaand-jhol",n:"Jaand ko Jhol",cat:"Drinks",q:"jaand jhol",m:["jaand","jhol"],k:"Warm rice-beer broth",d:"A soup-like drink made with jaand and spices, enjoyed in cooler months."},
+ {key:"jaand",n:"Jaand",cat:"Drinks",q:"jaad nepal rice beer",m:["jaad","jaand","jand","beer"],k:"Fermented rice beer",d:"Home brew of rice, millet or maize fermented in clay pots."},
+ {key:"raksi",n:"Local Raksi (Kodo / Makai)",cat:"Drinks",q:"raksi nepal",m:["raksi"],k:"Home-distilled spirit",d:"Distilled from finger millet (kodo) or maize, used at gatherings and rituals."},
+ {key:"mahuwa",n:"Mahuwa",cat:"Drinks",q:"mahua flowers",m:["mahua","mahuwa","madhuca"],k:"Flower liquor",d:"Made from mahuwa tree flowers, with a sweet earthy aroma."},
+ {key:"chamal",n:"Chamal",cat:"Grains",q:"rice grains nepal",m:["rice","chamal","paddy"],k:"Rice",d:"The staple grain, eaten boiled, beaten, ground into flour or fermented."},
+ {key:"lehenga",n:"Lehenga",cat:"Clothing",q:"tharu women traditional dress",m:["tharu"],k:"Women's gathered skirt",d:"Colourful long skirts, found in many varieties by region."},
+ {key:"choliya",n:"Choliya",cat:"Clothing",q:"tharu choli",m:["tharu"],k:"Women's blouse",d:"Fitted blouse worn with the lehenga."},
+ {key:"gunyu",n:"Gunyu",cat:"Clothing",q:"tharu gunyu cholo",m:["tharu","gunyu"],k:"Women's traditional wrap",d:"A traditional wrap-style garment worn by women."},
+ {key:"dhoti",n:"Dhoti",cat:"Clothing",q:"tharu man dhoti",m:["tharu"],k:"Men's lower wrap",d:"A white wrap tied at the waist."},
+ {key:"kotli",n:"Kotli",cat:"Clothing",q:"tharu men dress",m:["tharu"],k:"Men's waistcoat",d:"A short vest worn over a shirt, often at festivals."},
+ {key:"sutya",n:"Sutya",cat:"Jewellery",q:"tharu jewellery silver",m:["tharu"],k:"Silver neck ornament",d:"A heavy silver necklace worn by women."},
+ {key:"taunk",n:"Taunk",cat:"Jewellery",q:"tharu silver ornament",m:["tharu"],k:"Traditional silver ornament",d:"Silver jewellery handed down within families."},
+ {key:"jhilmilya",n:"Jhilmilya",cat:"Jewellery",q:"tharu ornaments",m:["tharu"],k:"Shimmering silver ornament",d:"Dangling decorative jewellery."},
+ {key:"dhakiya",n:"Dhakiya",cat:"Crafts",q:"dhakiya tharu basket",m:["dhakiya","dhakia","tharu"],k:"Woven basket",d:"Used to carry and store grains, vegetables and gifts."},
+ {key:"dilya",n:"Dilya",cat:"Crafts",q:"tharu grass craft",m:["tharu","dilya"],k:"Woven container",d:"Hand-plaited from grass and reed."},
+ {key:"helka",n:"Helka",cat:"Crafts",q:"helka tharu",m:["helka"],k:"Traditional household item",d:"Part of the Tharu woven craft tradition."},
+ {key:"suppa",n:"Suppa",cat:"Crafts",q:"nanglo winnowing tray nepal",m:["nanglo","winnow","suppa","sup"],k:"Winnowing tray",d:"A flat tray for separating husk from grain."}
+];
 
-    // Smooth scrolling
-    $('nav a, .btn').on('click', function(e) {
+var FESTIVALS = [
+ {n:"Maghi", when:"Mid-January", d:"The Tharu new year and the grandest festival. Families gather for feasts of dhikri, pork curry, ghonghi, fried snacks and rice drinks, and dance the Maghauta."},
+ {n:"Atwari", when:"Month of Bhadra", d:"A festival tied to farming and family. Households prepare special foods and observe rituals for the harvest."},
+ {n:"Jitiya", when:"Autumn", d:"Mothers fast for the wellbeing of their children and share food when the fast ends."},
+ {n:"Dashain", when:"Autumn", d:"Observed in Tharu style. Dhikri is among the dishes served at this time."},
+ {n:"Holi", when:"Spring", d:"Celebrated with colour, songs and community dances, with village feasts."},
+ {n:"Sakhiya and Lathi dance", when:"Festival season", d:"Circle dances performed with drums and sticks, passed from generation to generation."}
+];
 
-        var target = $(this).attr('href');
+var QUIZ = [
+ {q:"Which ingredient is dhikri mainly made from?", o:["Wheat flour","Rice flour","Maize flour","Lentil flour"], a:1},
+ {q:"Which festival is the Tharu new year?", o:["Maghi","Tihar","Teej","Lhosar"], a:0},
+ {q:"Ghonghi is a dish made from what?", o:["Freshwater snails","Mushrooms","Buffalo milk","Wild yam"], a:0},
+ {q:"In which region of Nepal do most Tharu live?", o:["High Himalaya","Kathmandu Valley","The Terai plains","Mustang"], a:2},
+ {q:"What is a suppa used for?", o:["Winnowing grain","Carrying water","Cooking rice","Brewing jaand"], a:0}
+];
 
-        if (target && target.startsWith('#')) {
-            e.preventDefault();
+$(function () {
+  var found = [], used = {}, pending = ITEMS.length, exts = ["jpg", "jpeg", "png", "webp"];
 
-            $('html, body').animate({
-                scrollTop: $(target).offset().top - 70
-            }, 700);
-        }
+  function strip(h) { return $("<div>").html(h || "").text().trim(); }
+  function finish() { if (--pending === 0) render(); }
 
+  function commons(it) {
+    $.ajax({
+      url: "https://commons.wikimedia.org/w/api.php", dataType: "json", timeout: 9000,
+      data: { action: "query", format: "json", origin: "*", generator: "search", gsrsearch: it.q, gsrnamespace: 6,
+              gsrlimit: 12, prop: "imageinfo", iiprop: "url|mime|size|extmetadata", iiurlwidth: 800 }
+    }).done(function (r) {
+      var pages = r.query ? $.map(r.query.pages, function (p) { return p; }) : [];
+      pages.sort(function (a, b) { return a.index - b.index; });
+      for (var i = 0; i < pages.length; i++) {
+        var ii = pages[i].imageinfo && pages[i].imageinfo[0];
+        if (!ii) continue;
+        var t = pages[i].title.toLowerCase();
+        if (!/^image\/(jpeg|png|webp)$/.test(ii.mime) || ii.width < 400) continue;
+        if (!it.m.some(function (w) { return t.indexOf(w) > -1; })) continue;
+        if (used[ii.thumburl]) continue;
+        used[ii.thumburl] = 1;
+        var e = ii.extmetadata || {};
+        it.img = ii.thumburl;
+        it.credit = {
+          by: strip(e.Artist && e.Artist.value) || "Wikimedia Commons contributor",
+          lic: strip(e.LicenseShortName && e.LicenseShortName.value),
+          url: ii.descriptionurl
+        };
+        found.push(it);
+        break;
+      }
+    }).always(finish);
+  }
+
+  function local(it) {
+    var i = 0;
+    (function next() {
+      if (i >= exts.length) { commons(it); return; }
+      var u = "images/" + it.key + "." + exts[i++], im = new Image();
+      im.onload = function () { it.img = u; it.credit = null; found.push(it); finish(); };
+      im.onerror = next;
+      im.src = u;
+    })();
+  }
+
+  var activeCat = "all";
+  function applyFilter() {
+    var s = $("#search").val().toLowerCase();
+    $(".card").each(function () {
+      var f = found[$(this).data("i")];
+      var okCat = activeCat === "all" || f.cat === activeCat;
+      var okTxt = !s || (f.n + " " + f.k + " " + f.cat).toLowerCase().indexOf(s) > -1;
+      $(this).toggle(okCat && okTxt);
     });
+  }
 
-    // Food card hover effect
-    $('.food-card').hover(
-        function() {
-            $(this).css('box-shadow',
-                '0 12px 30px rgba(0,0,0,0.18)');
-        },
-        function() {
-            $(this).css('box-shadow',
-                '0 5px 20px rgba(0,0,0,0.10)');
-        }
-    );
+  function render() {
+    found.sort(function (a, b) { return ITEMS.indexOf(a) - ITEMS.indexOf(b); });
+    $("#status").remove();
+    if (!found.length) {
+      $("#gallery .wrap").append('<p id="status">No photos could be loaded. Check your internet connection, or save photos in an images folder named like <code>ghonghi.jpg</code>.</p>');
+      $("#tabs, #search").hide();
+      return;
+    }
+    var cats = [];
+    found.forEach(function (f) { if (cats.indexOf(f.cat) < 0) cats.push(f.cat); });
+    $("#tabs").append('<button class="tab on" data-c="all">All (' + found.length + ')</button>');
+    cats.forEach(function (c) { $("#tabs").append('<button class="tab" data-c="' + c + '">' + c + '</button>'); });
+    found.forEach(function (f, i) {
+      var $c = $('<button class="card"></button>').attr({ "data-c": f.cat, "data-i": i });
+      $c.append($('<img loading="lazy">').attr({ src: f.img, alt: f.n }));
+      $c.append($("<div>").append($("<small>").text(f.cat), $("<h3>").text(f.n), $("<p>").text(f.k)));
+      $("#grid").append($c);
+    });
+  }
 
+  $("#tabs").on("click", ".tab", function () {
+    activeCat = $(this).data("c");
+    $("#tabs .tab").removeClass("on");
+    $(this).addClass("on");
+    applyFilter();
+  });
+  $("#search").on("input", applyFilter);
+
+  $("#grid").on("click", ".card", function () {
+    var f = found[$(this).data("i")];
+    $("#mi").attr({ src: f.img, alt: f.n });
+    $("#mt").text(f.n);
+    $("#mk").text(f.cat + " · " + f.k);
+    $("#md").text(f.d);
+    var $cr = $("#mc").empty();
+    if (f.credit) {
+      $cr.append("Photo: " + f.credit.by + (f.credit.lic ? " (" + f.credit.lic + ")" : "") + " via ")
+         .append($("<a>", { href: f.credit.url, target: "_blank", rel: "noopener", text: "Wikimedia Commons" }));
+    } else {
+      $cr.text("Photo from this website's images folder.");
+    }
+    $("#modal").addClass("open");
+    $(".x").focus();
+  });
+  $("#modal").on("click", function (e) {
+    if (e.target === this || $(e.target).hasClass("x")) $(this).removeClass("open");
+  });
+  $(document).on("keydown", function (e) {
+    if (e.key === "Escape") $("#modal").removeClass("open");
+  });
+
+  /* Festivals */
+  FESTIVALS.forEach(function (f, i) {
+    $("#ftabs").append('<button class="tab' + (i === 0 ? " on" : "") + '" data-i="' + i + '">' + f.n + '</button>');
+  });
+  function showFest(i) {
+    var f = FESTIVALS[i];
+    $("#fbox").empty().append($("<h3>").text(f.n), $("<em>").text(f.when), $("<p>").text(f.d));
+  }
+  $("#ftabs").on("click", ".tab", function () {
+    $("#ftabs .tab").removeClass("on");
+    $(this).addClass("on");
+    showFest($(this).data("i"));
+  });
+  showFest(0);
+
+  /* Recipe steps: click to mark done */
+  $("#steps").on("click", "li", function () {
+    $(this).css("opacity", $(this).css("opacity") == "1" ? .5 : 1);
+  });
+
+  /* Quiz */
+  var qi = 0, score = 0;
+  function showQ() {
+    var $b = $("#qbox").empty();
+    if (qi >= QUIZ.length) {
+      $b.append($("<h3>").text("You scored " + score + " out of " + QUIZ.length),
+                $('<button class="btn" id="again">Play again</button>'));
+      return;
+    }
+    var q = QUIZ[qi];
+    $b.append($("<h3>").text(q.q));
+    q.o.forEach(function (o, i) { $b.append($('<button class="opt"></button>').attr("data-i", i).text(o)); });
+    $b.append($('<div class="qmeta"></div>').text("Question " + (qi + 1) + " of " + QUIZ.length));
+  }
+  $("#qbox").on("click", ".opt", function () {
+    if ($(".opt.ok,.opt.no").length) return;
+    var i = $(this).data("i"), a = QUIZ[qi].a;
+    $(".opt").eq(a).addClass("ok");
+    if (i === a) score++; else $(this).addClass("no");
+    setTimeout(function () { qi++; showQ(); }, 1100);
+  });
+  $("#qbox").on("click", "#again", function () { qi = 0; score = 0; showQ(); });
+  showQ();
+
+  /* Counters */
+  var counted = false;
+  function countUp() {
+    $(".count").each(function () {
+      var $e = $(this), to = +$e.data("to");
+      $({ n: 0 }).animate({ n: to }, { duration: 1600, step: function (v) { $e.text(Math.floor(v).toLocaleString()); },
+        complete: function () { $e.text(to.toLocaleString()); } });
+    });
+  }
+
+  /* Nav, scroll and back to top */
+  $("#burger").on("click", function () {
+    var o = $("#menu").toggleClass("open").hasClass("open");
+    $(this).attr("aria-expanded", o);
+  });
+  $("#menu a").on("click", function () { $("#menu").removeClass("open"); });
+  $("#top-btn").on("click", function () { $("html,body").animate({ scrollTop: 0 }, 400); });
+  $(window).on("scroll", function () {
+    var y = $(window).scrollTop();
+    $("#top-btn").toggle(y > 500);
+    $("#menu a").each(function () {
+      var $s = $($(this).attr("href"));
+      $(this).toggleClass("on", $s.length && $s.offset().top <= y + 120 && $s.offset().top + $s.outerHeight() > y + 120);
+    });
+  });
+  if (!counted) { counted = true; countUp(); }
+
+  ITEMS.forEach(local);
 });
 </script>
-
 </body>
 </html>
