@@ -6,7 +6,99 @@
 <title>THARU DHAROHAR | Tharu Food Booking, Photoshoot Dresses, Jewellery and Crafts of Nepal</title>
 <meta name="description" content="THARU DHAROHAR (थारु धरोहर): book traditional Tharu food, rent dresses for photoshoots, and buy Tharu clothing, silver jewellery and handicrafts. Nepalgunj, Nepal.">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<style>
+:root{--br:#49362B;--gd:#D5B98A;--tc:#873F2D;--lt:#F4EBDD;--ink:#29251F;--cr:#F4EBDD;--dk:#29251F;--cd:#fff;--al:#ebdfc9;--hd:#49362B;--mu:#5a4a3e;--ln:#b9a98a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--cr:#1c1713;--dk:#efe4d0;--cd:#2b241d;--al:#241e18;--hd:#e3c99a;--mu:#cdbba4;--ln:#5b4c3e;--tc:#e08a73}}
+:root[data-theme="dark"]{--cr:#1c1713;--dk:#efe4d0;--cd:#2b241d;--al:#241e18;--hd:#e3c99a;--mu:#cdbba4;--ln:#5b4c3e;--tc:#e08a73}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{font:17px/1.65 'Mukta',system-ui,sans-serif;background:var(--cr);color:var(--dk)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--br);z-index:60}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;line-height:1.15}
+:focus-visible{outline:3px solid var(--tc);outline-offset:2px}
+.w{max-width:1140px;margin:auto;padding:0 20px}
+section{padding:70px 0}.alt{background:var(--al)}
+.band{height:14px;background:repeating-linear-gradient(45deg,var(--gd) 0 7px,var(--br) 7px 14px)}
+.hd{margin-bottom:26px;max-width:680px}.hd h2{font-size:clamp(2rem,4vw,2.9rem);color:var(--hd)}.hd p{margin-top:6px;color:var(--mu)}
+.sub{margin:34px 0 12px;font-size:1.7rem;color:var(--tc)}
+.note{background:var(--cd);border-left:5px solid var(--tc);padding:12px 16px;border-radius:0 12px 12px 0;font-size:.92rem;margin-bottom:22px}
+button{font:inherit;cursor:pointer}
+.btn{display:inline-block;background:var(--gd);color:var(--ink);font-weight:700;padding:11px 26px;border-radius:999px;border:2px solid var(--gd);text-decoration:none}
+.btn:hover{background:var(--lt)}.btn.o{background:transparent;color:var(--lt)}.btn.o:hover{background:var(--gd);color:var(--ink)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--br);color:var(--lt);box-shadow:0 2px 0 var(--gd)}
+nav{display:flex;align-items:center;gap:12px;height:68px}
+.lg{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gd);margin-right:auto}
+.lg i{width:38px;height:38px;border-radius:50%;border:2px solid var(--gd);display:grid;place-items:center;font:700 1.2rem 'Mukta',sans-serif;font-style:normal}
+.lg b{font:700 1.3rem 'Cormorant Garamond',serif;letter-spacing:.06em}
+#nl{display:flex;gap:13px;list-style:none}
+#nl a{color:inherit;text-decoration:none;font-size:.86rem;font-weight:600;padding:4px 0;border-bottom:2px solid transparent}
+#nl a:hover,#nl a.on{border-color:var(--gd);color:var(--gd)}
+.ib{background:none;border:0;color:var(--lt);font-size:1.25rem;position:relative;padding:6px}
+.ib span{position:absolute;top:-4px;right:-6px;background:var(--tc);color:#fff;font-size:.7rem;border-radius:999px;padding:0 6px}
+#bg{display:none}
+.hero{background:linear-gradient(rgba(41,37,31,.72),rgba(41,37,31,.82)),url(images/lehanga.jpg) center/cover var(--br);color:var(--lt);padding:120px 0 96px}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.8rem);max-width:15ch}.hero p{max-width:56ch;margin:16px 0 26px;font-size:1.1rem;color:#eadfc9}
+.tg{color:var(--gd);font:700 1.2rem 'Cormorant Garamond',serif;letter-spacing:.08em;margin-bottom:10px}
+.hero .btn{margin:0 10px 10px 0}
+.stats{display:flex;flex-wrap:wrap;gap:30px;margin-top:30px;padding-top:20px;border-top:1px solid rgba(213,185,138,.4)}
+.stats b{display:block;font:700 2rem 'Cormorant Garamond',serif;color:var(--gd)}.stats span{font-size:.9rem;color:#eadfc9}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.c{background:var(--cd);border-radius:18px;overflow:hidden;box-shadow:0 4px 14px rgba(41,37,31,.14);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;animation:up .5s both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.c:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(41,37,31,.2)}
+.im{aspect-ratio:4/3;overflow:hidden;background:#d9ccb4;position:relative}
+.im img{width:100%;height:100%;object-fit:cover;object-position:center 25%;transition:transform .4s;display:block}
+.pimg{cursor:zoom-in}.c:hover .im img{transform:scale(1.06)}
+.nm{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;background:linear-gradient(transparent,rgba(41,37,31,.88));color:#fff;font:700 1.15rem 'Cormorant Garamond',serif;pointer-events:none}
+.ph{display:grid;place-items:center;text-align:center;height:100%;font-size:3rem;color:var(--br);background:repeating-linear-gradient(45deg,#e6d9bf 0 10px,#dccdae 10px 20px)}
+.hb{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#aaa;font-size:1.1rem;z-index:2}.hb.on{color:var(--tc)}
+.tag2{position:absolute;left:10px;top:10px;background:var(--tc);color:#fff;font-size:.72rem;font-weight:700;border-radius:999px;padding:1px 11px;z-index:2}
+.b{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.b small{color:var(--tc);font-weight:700}.b h3{font-size:1.4rem;color:var(--hd)}.b p{font-size:.93rem;color:var(--mu);flex:1}
+.pr{font-weight:700;color:var(--hd)}.pr em{font:400 .75rem 'Mukta';color:var(--mu);margin-left:4px}
+.bt{display:flex;gap:8px;margin-top:8px}
+.bt button{flex:1;padding:8px 10px;border-radius:999px;border:2px solid var(--hd);background:transparent;color:var(--hd);font-weight:700;font-size:.85rem}
+.bt .ad{background:var(--br);color:var(--gd);border-color:var(--br)}
+.bt button:hover{background:var(--tc);border-color:var(--tc);color:#fff}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;align-items:center}
+.tools input[type=search],.tools select,.fm input,.fm textarea,.fm select{padding:10px 14px;border:2px solid var(--hd);border-radius:12px;font:inherit;background:var(--cd);color:var(--dk);width:100%}
+.tools input[type=search],.tools select{border-radius:999px;width:auto}.tools input[type=search]{flex:1;min-width:200px}
+.tools label{display:flex;gap:6px;align-items:center;font-weight:600}
+.tw{overflow-x:auto;background:var(--cd);border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:480px}td,th{padding:9px 14px;text-align:left;border-bottom:1px dashed var(--ln)}th{background:var(--br);color:var(--gd)}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}.cc{display:grid;gap:14px}
+.cd{display:flex;gap:14px;align-items:center;background:var(--cd);border-radius:16px;padding:16px 18px;border-left:6px solid var(--gd);box-shadow:0 3px 10px rgba(41,37,31,.1);text-decoration:none;color:inherit}
+.cd i{font-style:normal;font-size:1.6rem;width:46px;height:46px;border-radius:50%;background:var(--br);display:grid;place-items:center;flex:none}
+.cd b{display:block;color:var(--tc);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}.cd span{font-size:1.1rem;font-weight:700;color:var(--hd);word-break:break-all}
+a.cd:hover{border-color:var(--tc)}
+.fm{display:grid;gap:12px}.fm label{font-weight:600;font-size:.9rem}.row2{display:flex;gap:10px;flex-wrap:wrap}
+.pay{background:var(--cd);border:2px solid var(--gd);border-radius:20px;padding:24px}.pay h3{font-size:1.6rem;color:var(--tc)}
+.bk{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed var(--ln)}.bk span{font-size:.8rem;color:var(--mu);display:block}.bk b{font-size:1.1rem;color:var(--hd)}
+.cp2{border:2px solid var(--hd);background:none;color:var(--hd);border-radius:999px;padding:2px 14px;font-size:.8rem;font-weight:700}
+.mini{background:rgba(213,185,138,.25);border-radius:12px;padding:10px 14px;font-size:.88rem;margin:6px 0}
+footer{background:#29251F;color:#d7cbb4;padding:50px 0 24px;padding-bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}footer h3{color:var(--gd);margin-bottom:8px;font-size:1.3rem}
+footer a{color:#d7cbb4;display:block;text-decoration:none;padding:2px 0;cursor:pointer}footer a:hover{color:var(--gd)}
+.nw{display:flex;gap:8px;margin-top:8px}.nw input{padding:10px 14px;border:2px solid var(--gd);border-radius:12px;font:inherit;width:100%}
+.cp{text-align:center;margin-top:30px;padding-top:18px;border-top:1px solid #4d4438;font-size:.88rem}.small{font-size:.8rem;color:var(--mu)}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:2px solid var(--br);background:var(--gd);color:var(--ink);font-size:1.2rem;display:none;z-index:60}
+#dr{position:fixed;top:0;right:0;bottom:0;width:min(430px,100%);background:var(--cr);border-left:4px solid var(--gd);z-index:90;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}
+#dr.on{transform:none}.dh{padding:14px 20px;display:flex;justify-content:space-between;align-items:center;background:var(--br);color:var(--gd)}
+.db{flex:1;overflow:auto;padding:14px 20px}
+.ci{display:grid;grid-template-columns:1fr auto auto auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px dashed var(--ln);font-size:.92rem}
+.q button{width:26px;height:26px;border-radius:50%;border:2px solid var(--hd);background:var(--cd);color:var(--dk);font-weight:700}.q span{display:inline-block;min-width:24px;text-align:center}
+.ln{display:flex;justify-content:space-between;padding:4px 0}.ln.t{font-weight:700;font-size:1.15rem;border-top:2px solid var(--gd);margin:6px 0 10px;padding-top:8px}
+#vl{position:fixed;inset:0;background:rgba(41,37,31,.6);display:none;z-index:80}#vl.on{display:block}
+#md{position:fixed;inset:0;background:rgba(41,37,31,.85);display:none;align-items:center;justify-content:center;padding:20px;z-index:110}#md.on{display:flex}
+.mb{background:var(--cr);max-width:660px;width:100%;max-height:92vh;overflow:auto;border:4px solid var(--gd);border-radius:20px;position:relative}
+.mb .im{aspect-ratio:auto;max-height:60vh;background:#222}.mb .im img{object-fit:contain;max-height:60vh;margin:auto}
+.mb .t{padding:18px 24px 24px}.mb .t h3{font-size:1.9rem;color:var(--hd)}.mb .t p{margin:6px 0}
+.x{position:absolute;top:8px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:var(--lt);color:var(--ink);font-size:1.5rem;z-index:3}
+#ts{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#29251F;color:#fff;padding:10px 20px;border-radius:999px;display:none;z-index:130;max-width:90%}
+@media(max-width:1220px){#nl{display:none;position:absolute;top:68px;left:0;right:0;background:var(--br);flex-direction:column;padding:14px 20px}#nl.on{display:flex}#bg{display:block}}
+@media(max-width:800px){section{padding:52px 0}.ct{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
 <header><div class="w"><nav aria-label="Main">
@@ -109,6 +201,126 @@
 <div id="md" role="dialog" aria-modal="true" aria-label="Details"><div class="mb"><button class="x" aria-label="Close">×</button><div id="mc"></div></div></div>
 <div id="ts" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-<script src="script.js"></script>
+<script>
+var PHONE="9779762768146",BANK="Siddhartha Bank Limited, Amisa Chaudhary, A/C 01519280140";
+/* P = [id, name, category, photo in images/, price Rs, description, cultural note, ingredients/materials, mode (food|rent|sale), unit (optional)] */
+var P=[
+["thali","Tharu Thali","Foods","tharu_thali.jpg",750,"Fish, curries, pickles and sides served on a brass plate.","A shared meal that shows the range of Tharu food.","Varies by family.","food"],
+["fish","Sidhara Machha with Chiura","Foods","siddhra_machha.jpg",400,"Crispy fried dried fish with beaten rice and tomato chutney.","Dried fish is well loved in western Tharu cuisine.","Dried fish, chiura, tomato, chilli.","food"],
+["pork","Tharu Pork Meat","Foods","pork_meat.jpg",550,"Slow-cooked pork in a rich, spicy gravy.","Common at Maghi and other festivals.","Pork and spices.","food"],
+["achar","Aaluko Achar Set","Foods","aaluko_achar.jpg",200,"Spiced potato and pea fry served with a savoury omelette.","A popular side with rice and dhikri.","Potato, peas, spices, egg.","food"],
+["jhol","Jaand ko Jhol","Foods","jaand_ko_jhol.jpg",150,"Traditional rice-based drink served in a metal bowl.","Shared at gatherings.","Fermented rice.","food"],
+["dhikri","Dhikri","Foods","dhikri.jpg",250,"Soft steamed rice-flour dhikri with potato and fish chutney.","Essential at the Maghi festival.","Rice flour and warm water.","food"],
+["ghonghi","Ghonghi Curry","Foods","ghonghi.jpg",300,"Freshwater snail curry with fresh coriander.","A signature Tharu dish of the paddy season.","Freshwater snails and spices.","food"],
+["pack","Birthday Thali Pack (10 people)","Foods","tharu_thali.jpg",6000,"Small-event pack: Tharu thali for 10 guests. Book 3 days ahead.","For birthdays and family gatherings.","Varies.","food","per pack"],
+["lehW","Black and White Lehenga Set","Clothing","1.jpg",5500,"White lehenga with bold black borders, black choliya and a sheer dupatta.","A full festival set.","Cotton and net.","sale"],
+["lehR","Red Festival Lehenga","Clothing","lehanga.jpg",6500,"Gathered red skirt with peacock embroidery, patchwork and a dupatta.","Worn at festivals. Styles differ by region.","Cotton and printed fabric.","sale"],
+["choli","Embroidered Choliya","Clothing","choliya.jpg",2200,"Fitted black blouse with white and red trim.","Worn with the lehenga.","Cotton.","sale"],
+["gunyu","Gunyu and Choli Set","Clothing","gunyu_choli.jpg",3200,"White wrap-style gunyu with a black choli, worn with silver jewellery.","A traditional women’s outfit seen in some communities.","Cotton.","sale"],
+["dhoti","Men’s Dhoti","Clothing","dhoti.jpg",1200,"White lower wrap tied at the waist.","Comfortable men’s wear.","Cotton.","sale"],
+["kotli","Men’s Aaskot (Waistcoat)","Clothing","aaskot.jpg",2500,"Waistcoat worn over a shirt, often with a cap.","Worn at festivals.","Wool blend.","sale"],
+["r_gunyu","Gunyu Choli (Rent)","Rentals","gunyu_choli.jpg",1800,"White gunyu with black choli and silver accessories, for shoots and events.","Rent per day with a refundable deposit.","Cotton.","rent"],
+["r_lehW","Black and White Lehenga (Rent)","Rentals","1.jpg",1800,"Printed lehenga with net dupatta, great for dance and photo shoots.","Rent per day with a refundable deposit.","Cotton and net.","rent"],
+["r_lehR","Red Festival Lehenga (Rent)","Rentals","lehanga.jpg",2000,"Bright red lehenga with peacock embroidery.","Rent per day with a refundable deposit.","Cotton.","rent"],
+["r_choli","Embroidered Choliya (Rent)","Rentals","choliya.jpg",1200,"Black choliya with white lace and red piping.","Rent per day with a refundable deposit.","Cotton.","rent"],
+["r_dhoti","Men’s Dhoti Set (Rent)","Rentals","dhoti.jpg",1000,"White dhoti with headscarf for couple shoots.","Rent per day with a refundable deposit.","Cotton.","rent"],
+["r_kotli","Men’s Aaskot Set (Rent)","Rentals","aaskot.jpg",900,"Waistcoat with kurta and topi.","Rent per day with a refundable deposit.","Wool blend.","rent"],
+["hasuli","Long Pendant Necklace","Jewellery","images__1_.jpg",9500,"Long silver-style necklace with woven panels and a large pendant with bells.","Worn for festivals.","Silver-tone metal.","sale"],
+["bang","Silver Bangles (pair)","Jewellery","images__3_.jpg",4500,"Heavy open bangles with carved patterns and curled ends.","Handmade-style bangles.","Silver-tone metal.","sale"],
+["tika","Maang Tikka Headpiece","Jewellery","images__2_.jpg",3200,"Head piece with hanging chains and bells.","A hair and head accessory.","Silver-tone metal.","sale"],
+["tassel","Tassel Earrings","Jewellery","images__5_.jpg",2800,"Pair with a red stone, long chains and small bells.","Decorative traditional accessories.","Silver-tone metal.","sale"],
+["coinset","Coin and Disc Ornament Set","Jewellery","images__4_.jpg",6500,"Pair of ornaments with discs, coins and hanging pieces.","Traditional ornament set.","Metal and coins.","sale"],
+["coin","Coin Necklace","Jewellery","images.jpg",1200,"Silver-tone coins on a thick black cord.","Ornaments are often passed down in families.","Coins and cotton cord.","sale"],
+["deluwa","Deluwa Basket","Handicrafts","deluwa.jpg",1800,"Basket decorated with colourful beads and flower shapes.","A decorated craft for celebrations.","Woven fibre and beads.","sale"],
+["bset","Decorative Basket and Tray Set","Handicrafts","images__6_.jpg",2500,"Red and green woven trays and baskets with flowers and strings.","Used for celebrations and home decor.","Woven fibre.","sale"],
+["dhakiya","Dhakiya Basket","Handicrafts","dhakiya.jpg",450,"Large coiled grass basket with coloured patterns.","Used to carry and store grains and gifts.","Grass and natural fibre.","sale"]
+];
+var UN={food:"per plate",rent:"per day",sale:"each"};
+/* heritage cards: [title, text, photo or "", emoji shown when no photo] */
+var LIFE=[["Badghar","The traditional village headman who leads community decisions. The role varies by region.","","🏡"],["Kitchen utensils","Brass plates, bowls and clay pots used for everyday and festival meals.","tharu_thali.jpg"],["Farming and fishing","Rice farming and fishing shape daily life in the Terai.","","🎣"],["Storage and baskets","Handmade grass baskets for grain and household goods.","dhakiya.jpg"]];
+var FEST=[["Maghi","The Tharu new year in mid-January and the grandest festival. Families share dhikri, pork and fish.","","🔥"],["Jitiya","Mothers fast for the wellbeing of their children.","","🌾"],["Atwari","Celebrated in the month of Bhadra with family and farming rituals.","","🥁"],["Sakhiya dance","A community circle dance performed at festivals.","","💃"]];
+var STORY=[["History and identity","The Tharu are indigenous to the Terai of Nepal and northern India. The 2011 census counted 1,737,470 Tharu people, 6.6% of Nepal.","","📜"],["Food culture","Rice-based foods like dhikri, plus snails, fish and pork at festivals.","tharu_thali.jpg"],["Clothing traditions","Lehenga, choliya, gunyu, dhoti and kotli. Styles differ by region.","lehanga.jpg"],["Art and craft","Women weave baskets from grass and reed and paint patterns on mud walls.","images__6_.jpg"]];
+var REG=[["Dangaura Tharu","Dang and Deukhuri valleys in the west.","","🌿"],["Rana Tharu","Mostly in the far west, in Kailali and Kanchanpur.","","🌾"],["Kochila Tharu","Eastern and central Nepal.","","🌅"],["Kathariya Tharu","Mostly in Kailali district.","","🏞"]];
+var GIFT=[["Basket Gift Set","A woven, beaded basket, ready to gift.","deluwa.jpg"],["Silver Accessory Gift","Long pendant necklace in a gift box.","images__1_.jpg"],["Tharu Home Decor","Decorative woven trays and baskets.","images__6_.jpg"]];
+var DICT=[["Dhikri","ढिक्री","Steamed rice-flour food"],["Ghonghi","घोँगी","Freshwater snail dish"],["Jaand","जाँड","Fermented rice drink"],["Sidhara","सिधरा","Dried small fish"],["Maghi","माघी","Tharu new year"],["Badghar","बडघर","Village headman"],["Dhakiya","ढकिया","Woven basket"]];
+
+$(function(){
+function ld(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+var cart=ld("td-cart",{}),wish=ld("td-wish",{});
+function sv(){try{localStorage.setItem("td-cart",JSON.stringify(cart));localStorage.setItem("td-wish",JSON.stringify(wish))}catch(e){}}
+function rs(n){return "Rs "+n.toLocaleString()}
+function by(id){for(var i=0;i<P.length;i++)if(P[i][0]===id)return P[i]}
+function ts(m){$("#ts").stop(true,true).text(m).fadeIn(150).delay(1700).fadeOut(250)}
+window.tdErr=function(el){$(el).replaceWith('<div class="ph">🏺</div>')};
+function img(f,alt,cls,id){var s=(window.IMG&&IMG[f])||"images/"+encodeURIComponent(f);return '<img loading="lazy" class="'+cls+'" src="'+s+'" alt="'+alt+'"'+(id?' data-id="'+id+'"':'')+' onerror="tdErr(this)">'}
+function un(p){return p[9]||UN[p[8]]}
+function card(p){return '<article class="c"><div class="im">'+img(p[3],p[1]+": "+p[5],"pimg",p[0])+(p[8]=="rent"?'<span class="tag2">Rent</span>':p[8]=="food"?'<span class="tag2">Bookable</span>':'')+'<span class="nm">'+p[1]+'</span><button class="hb'+(wish[p[0]]?' on':'')+'" data-id="'+p[0]+'" aria-label="Wishlist '+p[1]+'">♥</button></div><div class="b"><small>'+p[2]+'</small><h3>'+p[1]+'</h3><p>'+p[5]+'</p><div class="pr">'+rs(p[4])+'<em>'+un(p)+'</em></div><div class="bt"><button class="vd" data-id="'+p[0]+'">View Details</button><button class="ad" data-id="'+p[0]+'">Add to Cart</button></div></div></article>'}
+function info(sel,list,btn){$(sel).html(list.map(function(x){return '<article class="c"><div class="im">'+(x[2]?img(x[2],x[0],"",""):'<div class="ph">'+x[3]+'</div>')+'<span class="nm">'+x[0]+'</span></div><div class="b"><h3>'+x[0]+'</h3><p>'+x[1]+'</p>'+(btn?'<div class="bt"><button class="enq" data-n="'+x[0]+'">Enquire</button></div>':'')+'</div></article>'}).join(""))}
+function cats(){["Foods","Clothing","Rentals","Jewellery","Handicrafts"].forEach(function(c){$("#g-"+c).html(P.filter(function(p){return p[2]===c}).map(card).join(""))})}
+function shop(){var q=$("#q").val().toLowerCase(),c=$("#fc").val(),s=$("#so").val(),w=$("#wo").prop("checked");
+var L=P.filter(function(p){return(!c||p[2]===c)&&(!w||wish[p[0]])&&(!q||(p[1]+" "+p[5]+" "+p[2]).toLowerCase().indexOf(q)>-1)});
+if(s==="lo")L.sort(function(a,b){return a[4]-b[4]});if(s==="hi")L.sort(function(a,b){return b[4]-a[4]});if(s==="az")L.sort(function(a,b){return a[1]<b[1]?-1:1});
+$("#g-shop").html(L.length?L.map(card).join(""):"<p>No products match your search.</p>")}
+$("#q,#fc,#so,#wo").on("input change",shop);
+function dict(){var q=$("#dq").val().toLowerCase();$("#dict tbody").html(DICT.filter(function(d){return d.join(" ").toLowerCase().indexOf(q)>-1}).map(function(d){return"<tr><td>"+d[0]+"</td><td>"+d[1]+"</td><td>"+d[2]+"</td></tr>"}).join(""))}
+$("#dq").on("input",dict);
+function wc(){$("#wc").text(Object.keys(wish).length)}
+function go(s){$("html,body").animate({scrollTop:$(s).offset().top-70},400)}
+$(document).on("click",".hb",function(){var id=$(this).data("id");if(wish[id])delete wish[id];else wish[id]=1;sv();wc();$(".hb[data-id='"+id+"']").toggleClass("on",!!wish[id]);ts(wish[id]?"Added to wishlist":"Removed from wishlist");if($("#wo").prop("checked"))shop()});
+$("#wb").on("click",function(){$("#wo").prop("checked",true);$("#fc").val("");shop();go("#shop")});
+$(document).on("click",".vd,.pimg",function(){var p=by($(this).data("id"));if(!p)return;
+$("#mc").html('<div class="im">'+img(p[3],p[1],"","")+'<span class="nm">'+p[1]+'</span></div><div class="t"><small style="color:var(--tc);font-weight:700">'+p[2]+'</small><h3>'+p[1]+'</h3><p>'+p[5]+'</p><p><b>Cultural note:</b> '+p[6]+'</p><p><b>Ingredients / materials:</b> '+p[7]+'</p><p class="pr">'+rs(p[4])+'<em>'+un(p)+'</em></p><div class="bt"><button class="ad" data-id="'+p[0]+'">Add to Cart</button></div></div>');$("#md").addClass("on")});
+$("#md").on("click",function(e){if(e.target===this||$(e.target).hasClass("x"))$(this).removeClass("on")});
+
+/* cart, delivery and payment */
+function dch(){if($("#dm").val()=="v")return 0;var k=parseFloat($("#km").val());if(!(k>0))return null;return k<=10?100:100+50*Math.ceil(k-10)}
+function drawCart(){var h="",n=0,t=0,nd=false;
+$.each(cart,function(id,q){var p=by(id);if(!p)return;n+=q;t+=q*p[4];if(p[8]!="sale")nd=true;
+h+='<div class="ci"><div><b>'+p[1]+'</b><br><small>'+rs(p[4])+' '+un(p)+'</small></div><div class="q" data-id="'+id+'"><button data-d="-1" aria-label="Decrease">−</button><span>'+q+'</span><button data-d="1" aria-label="Increase">+</button></div><div>'+rs(q*p[4])+'</div><button class="rm ib" data-id="'+id+'" aria-label="Remove" style="color:var(--tc)">🗑</button></div>'});
+var vis=$("#dm").val()=="v",d=dch();
+$("#ci").html(h||"<p>Your cart is empty.</p>");$("#cc2").text(n);$("#sb2").text(rs(t));
+$("#km").toggle(!vis);$("#dtw").toggle(nd);$("#ka").prop("required",!vis);
+$("#dn").text(vis?"No delivery charge when you visit the shop.":"Delivery: Rs 100 up to 10 km, then Rs 50 for every extra km.");
+$("#dl").text(vis?"Rs 0":d===null?"Enter distance":rs(d));$("#tt").text(rs(t+(d||0)));
+$("#pi").html(vis?"<b>Payment: cash at the shop</b><br>Cash is accepted only when you visit us in person.":"<b>Payment: online bank transfer only</b><br>Siddhartha Bank Limited<br>Amisa Chaudhary<br>A/C <b>01519280140</b> <button type='button' class='cp2' data-cp='01519280140'>Copy</button>");sv()}
+$(document).on("click",".ad",function(){var id=$(this).data("id");cart[id]=(cart[id]||0)+1;drawCart();ts(by(id)[1]+" added to cart")});
+$("#ci").on("click",".q button",function(){var id=$(this).parent().data("id");cart[id]+=Number($(this).data("d"));if(cart[id]<1)delete cart[id];drawCart()});
+$("#ci").on("click",".rm",function(){delete cart[$(this).data("id")];drawCart()});
+$("#dm,#km").on("input change",drawCart);
+function dr(o){$("#dr").toggleClass("on",o);$("#vl").toggleClass("on",o)}
+$("#cb").on("click",function(){dr(true)});$("#cx,#vl").on("click",function(){dr(false)});
+$(document).on("keydown",function(e){if(e.key==="Escape"){dr(false);$("#md").removeClass("on")}});
+$(document).on("click",".cp2",function(){var b=this,t=$(b).data("cp"),o=b.textContent;function d(){b.textContent="Copied ✓";setTimeout(function(){b.textContent=o},1500)}
+try{navigator.clipboard.writeText(t).then(d,function(){prompt("Copy:",t)})}catch(e){prompt("Copy:",t)}});
+function wa(m){window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(m),"_blank")}
+$("#ck").on("submit",function(e){e.preventDefault();var L=[],t=0,nd=false;
+$.each(cart,function(id,q){var p=by(id);L.push("- "+p[1]+" x"+q+" = "+rs(q*p[4]));t+=q*p[4];if(p[8]!="sale")nd=true});
+if(!L.length){ts("Your cart is empty");return}
+var vis=$("#dm").val()=="v",d=dch();if(!vis&&d===null){ts("Please enter the distance in km");return}
+if(nd&&!$("#kd").val()){ts("Please choose a date for food / rental");return}
+wa("Hello THARU DHAROHAR! I would like to order:\n"+L.join("\n")+"\nItems: "+rs(t)+"\n"+(vis?"Method: I will visit the shop (cash at shop)":"Method: Home delivery, "+$("#km").val()+" km\nDelivery charge: "+rs(d)+"\nPayment: online bank transfer ("+BANK+"). I will send the screenshot.")+"\nTotal: "+rs(t+(d||0))+"\nDate (food/rental): "+($("#kd").val()||"N/A")+"\nName: "+$("#kn").val()+"\nPhone: "+$("#kp").val()+"\nAddress: "+($("#ka").val()||"-"))});
+$("#bf").on("submit",function(e){e.preventDefault();
+wa("Booking request\nType: "+$("#bt").val()+"\nDate: "+$("#bd").val()+"\nName: "+$("#bn").val()+"\nPhone: "+$("#bp").val()+"\nDetails: "+($("#bm").val()||"-")+"\nI will pay the advance online by bank transfer ("+BANK+") and send the screenshot.")});
+
+/* contact */
+function body(){return"Name: "+$("#cn").val()+"\nEmail: "+$("#ce").val()+"\n\n"+$("#cm").val()}
+$("#cf").on("submit",function(e){e.preventDefault();location.href="mailto:amisachau123@gmail.com?subject="+encodeURIComponent($("#cs").val()||"Enquiry from THARU DHAROHAR website")+"&body="+encodeURIComponent(body());ts("Opening your email app…")});
+$("#cwa").on("click",function(){if(!$("#cn").val()||!$("#cm").val()){ts("Please fill in your name and message");return}wa("Subject: "+($("#cs").val()||"Enquiry")+"\n"+body())});
+$(document).on("click",".enq",function(){wa("Hello! I would like to enquire about: "+$(this).data("n"))});
+
+/* misc */
+$("#sb").on("click",function(){go("#shop");setTimeout(function(){$("#q").focus()},450)});
+$(".fl").on("click",function(){$("#fc").val($(this).data("c"));shop();go("#shop")});
+$("#bg").on("click",function(){var o=$("#nl").toggleClass("on").hasClass("on");$(this).attr("aria-expanded",o)});
+$("#nl a").on("click",function(){$("#nl").removeClass("on")});
+$("#nf").on("submit",function(e){e.preventDefault();this.reset();ts("Thank you for joining!")});
+$("#top").on("click",function(){$("html,body").animate({scrollTop:0},400)});
+$(window).on("scroll",function(){var y=$(window).scrollTop();$("#top").toggle(y>600);
+$("#nl a").each(function(){var s=$($(this).attr("href"));$(this).toggleClass("on",s.length>0&&s.offset().top<=y+110&&s.offset().top+s.outerHeight()>y+110)})});
+$("#n1").text(P.length);
+info("#g-life",LIFE);info("#g-fest",FEST);info("#g-story",STORY);info("#g-reg",REG);info("#g-gift",GIFT,true);
+cats();shop();dict();drawCart();wc();
+});
+</script>
 </body>
 </html>
