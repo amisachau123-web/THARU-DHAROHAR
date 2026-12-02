@@ -1,57 +1,114 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>THARU DHAROHAR | Food Booking, Photoshoot Dresses, Jewellery & Crafts</title>
-<link rel="stylesheet" href="style.css"></head><body>
-<nav><div class="wrap"><div class="logo">थारु धरोहर <small>· THARU DHAROHAR</small></div>
-<div class="links"><a href="#services">Services</a><a href="#shop">Shop</a><a href="#booking">Booking</a><a href="#payment">Payment</a><a href="#contact">Contact</a></div>
-<button class="cartbtn" onclick="openCart()">🛒 Cart <span id="cc">0</span></button></div></nav>
-
-<header class="hero"><div class="wrap"><div>
-<div class="tag">OUR CULTURE · OUR IDENTITY · OUR PRIDE</div>
-<h1>Taste, Wear & Celebrate Tharu Heritage</h1>
-<p>Book authentic Tharu food for your event, rent traditional dresses for photoshoots, or buy handcrafted jewellery and attire from Nepalgunj, Nepal.</p>
-<a class="btn p" href="#shop">Shop &amp; Book Now</a><a class="btn" href="#booking">Reserve a Date</a>
-<div class="stats"><div><b>4</b>Services</div><div><b>29</b>Products</div><div><b>Rs 150+</b>Starting price</div></div></div>
-<img alt="Tharu traditional dress" style="width:100%;max-height:430px;object-fit:cover;object-position:top;border-radius:200px 200px 20px 20px;border:4px solid var(--gold)" id="hi">
-</div></header><div class="pat"></div>
-
-<section id="services"><div class="wrap"><h2 class="t">Our Services</h2><p class="sub">One trusted place for food, fashion and heritage. Prices follow common Nepali market rates.</p>
-<div class="grid">
-<div class="svc"><div class="ic">🍛</div><h3>Food Booking</h3><p>Pre-book dhikri, ghonghi, fish &amp; thali for any future date.</p><button class="add" onclick="filt('food')">View Menu</button></div>
-<div class="svc"><div class="ic">📸</div><h3>Photoshoot Dresses</h3><p>Rent bridal &amp; festival outfits per day for shoots and events.</p><button class="add" onclick="filt('rent')">Rent a Dress</button></div>
-<div class="svc"><div class="ic">👗</div><h3>Dresses for Sale</h3><p>Lehenga, choliya, gunyu and kotli ready to own.</p><button class="add" onclick="filt('dress')">Buy Dresses</button></div>
-<div class="svc"><div class="ic">💍</div><h3>Jewellery &amp; Crafts</h3><p>Silver ornaments and hand-woven treasures.</p><button class="add" onclick="filt('jewel')">Browse</button></div>
-</div></div></section>
-
-<section id="shop" style="background:rgba(200,144,46,.08)"><div class="wrap"><h2 class="t">Shop &amp; Book</h2><p class="sub">Add items to your cart. Food and rentals ask for your date, then you confirm everything on WhatsApp.</p>
-<div class="tabs" id="tabs"></div><div class="grid" id="pg"></div></div></section>
-
-<section id="booking"><div class="wrap"><div class="book"><div><h2>Reserve Your Date</h2>
-<p>Planning a birthday, family get-together, Maghi gathering or photoshoot? Tell us the date and we will prepare everything. We take small events only, not weddings.</p>
-<ul><li>Food booked 3 days ahead (small events, up to about 30 guests)</li><li>Dress rental: 1-day price, delivery &amp; return arranged</li><li>Refundable deposit on rentals</li><li>Custom Tharu thali for groups</li></ul></div>
-<div style="color:var(--ink)"><input id="bn" placeholder="Your name"><input id="bp" placeholder="Phone number"><select id="bt"><option>Food booking</option><option>Photoshoot dress rental</option><option>Both food &amp; dress</option></select><input id="bd" type="date"><textarea id="bm" rows="2" placeholder="Number of people / details"></textarea><div class="mini"><b>Payment: online only</b><br>Pay the advance to Siddhartha Bank Ltd, Amisa Chaudhary, A/C 01519280140 and send the screenshot on WhatsApp. Cash is accepted only if you visit the shop.</div><button class="wa" onclick="bookWA()">Send Booking on WhatsApp</button></div></div></div></section>
-
-<section style="padding-top:0"><div class="wrap"><h2 class="t">How It Works</h2><p class="sub"></p>
-<div class="grid how"><div><h3>Choose</h3><p>Pick food, dresses or jewellery.</p></div><div><h3>Select Date</h3><p>For booking items, choose your event date.</p></div><div><h3>Confirm</h3><p>Send the order on WhatsApp.</p></div><div><h3>Enjoy</h3><p>Pick up or get it delivered fresh.</p></div></div></div></section>
-
-<section id="payment"><div class="wrap"><h2 class="t">Pay by Bank Transfer</h2><p class="sub">Pay for food booking, dress rental, or anything you buy directly to our bank account. Online payment only. Cash is accepted only when you visit our shop.</p>
-<div class="pay"><div class="bank">
-<div class="bk"><div><span>Bank</span><br><b>Siddhartha Bank Limited</b></div></div>
-<div class="bk"><div><span>Account holder</span><br><b>Amisa Chaudhary</b></div><button class="cp" onclick="cpy('Amisa Chaudhary',this)">Copy</button></div>
-<div class="bk"><div><span>Account number</span><br><b>01519280140</b></div><button class="cp" onclick="cpy('01519280140',this)">Copy</button></div></div>
-<div class="grid how" style="margin-top:26px"><div><h3>Order</h3><p>Add items or fill the booking form.</p></div><div><h3>Pay</h3><p>Send the amount by mobile banking, ConnectIPS or bank deposit.</p></div><div><h3>Send Proof</h3><p>WhatsApp the payment screenshot to 9762768146.</p></div><div><h3>Confirmed</h3><p>We confirm your order, date and delivery.</p></div></div>
-<p class="note">For food bookings and dress rentals, an advance payment confirms your date; the amount is agreed on WhatsApp. Rental deposits are refundable on return.</p></div></div></section>
-<section id="contact" style="background:rgba(123,30,43,.07)"><div class="wrap"><h2 class="t">Contact Us</h2><p class="sub">📍 Nepalgunj, Nepal · 📞 9762768146 · ✉ amisachau123@gmail.com</p>
-<div style="text-align:center"><a class="btn p" href="https://wa.me/9779762768146">💬 WhatsApp</a><a class="btn" style="color:var(--mar)" href="tel:+9779762768146">📞 Call</a></div></div></section>
-<footer>© 2026 THARU DHAROHAR · Our Culture. Our Identity. Our Pride.<br>Prices are indicative and confirmed by the seller.</footer>
-
-<div class="drawer" id="dr"><div style="display:flex;justify-content:space-between"><h3>Your Cart</h3><button onclick="closeCart()" style="border:0;background:none;font-size:1.4rem;color:var(--ink)">✕</button></div>
-<div class="mini"><b>How do you want your order?</b><select id="dm" onchange="upd()"><option value="d">Home delivery (online payment)</option><option value="v">I will visit the shop (cash at shop)</option></select><input id="km" type="number" min="1" step="0.5" placeholder="Distance from our shop (km)" oninput="upd()"><div id="dn" style="color:var(--mut)"></div></div>
-<div id="ci"></div><div class="ci"><span>Items</span><span id="sub">Rs 0</span></div><div class="ci"><span>Delivery charge</span><span id="dl">Rs 0</span></div><div class="ci"><b>Total</b><b id="tot">Rs 0</b></div>
-<input id="cn" placeholder="Your name"><input id="cp" placeholder="Phone number"><input id="cd" type="date" title="Date for food / rental"><input id="ca" placeholder="Address / delivery area">
-<button class="wa" onclick="orderWA()">Order on WhatsApp</button>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>THARU DHAROHAR | Tharu Food Booking, Photoshoot Dresses, Jewellery and Crafts of Nepal</title>
+<meta name="description" content="THARU DHAROHAR (थारु धरोहर): book traditional Tharu food, rent dresses for photoshoots, and buy Tharu clothing, silver jewellery and handicrafts. Nepalgunj, Nepal.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="w"><nav aria-label="Main">
+<a class="lg" href="#home"><i aria-hidden="true">थ</i><b>THARU DHAROHAR</b></a>
+<ul id="nl"><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#foods">Foods</a></li><li><a href="#clothing">Clothing</a></li><li><a href="#rentals">Rentals</a></li><li><a href="#jewellery">Jewellery</a></li><li><a href="#crafts">Handicrafts</a></li><li><a href="#heritage">Heritage</a></li><li><a href="#shop">Shop</a></li><li><a href="#booking">Booking</a></li><li><a href="#contact">Contact Us</a></li></ul>
+<button class="ib" id="sb" aria-label="Search products">🔍</button>
+<button class="ib" id="wb" aria-label="Show wishlist">♥<span id="wc">0</span></button>
+<button class="ib" id="cb" aria-label="Open cart">🛒<span id="cc2">0</span></button>
+<button class="ib" id="bg" aria-label="Menu" aria-expanded="false">☰</button>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="w">
+<div class="tg">थारु धरोहर · Our Culture. Our Identity. Our Pride.</div>
+<h1>Discover the Beauty of Tharu Heritage</h1>
+<p>Book traditional Tharu food for your small event, rent dresses for photoshoots, and buy Tharu clothing, silver jewellery and handicrafts from Nepalgunj, Nepal.</p>
+<a class="btn" href="#shop">Shop Traditional Products</a><a class="btn o" href="#booking">Book a Date</a><a class="btn o" href="#heritage">Explore Our Heritage</a>
+<div class="stats"><div><b id="n1">0</b><span>products to explore</span></div><div><b>1.74M</b><span>Tharu people in Nepal (2011 census)</span></div><div><b>Maghi</b><span>the Tharu new year, in January</span></div></div>
+</div></section>
+<div class="band"></div>
+<section id="about"><div class="w"><div class="hd"><h2>Welcome to Tharu Dharohar</h2><p>Tharu Dharohar celebrates the culture, traditions and craftsmanship of the Tharu community. Book authentic food for birthdays and family gatherings, rent traditional dresses for photoshoots, or take home clothing, silver jewellery and handmade crafts, all in one place.</p></div></div></section>
+<section id="foods" class="alt"><div class="w"><div class="hd"><h2>Traditional Foods</h2><p>Dhikri, ghonghi, fish and pork from the Terai kitchen. Add dishes to your cart and choose your event date. Small events only (birthdays, family gatherings), booked 3 days ahead.</p></div><div class="g" id="g-Foods"></div></div></section>
+<section id="clothing"><div class="w"><div class="hd"><h2>Traditional Clothing</h2><p>Lehenga, choliya, gunyu, dhoti and kotli, ready to buy.</p></div><div class="note">Clothing styles, colours and patterns differ between Tharu regions and communities. No one design represents all Tharu people.</div><div class="g" id="g-Clothing"></div></div></section>
+<section id="rentals" class="alt"><div class="w"><div class="hd"><h2>Dresses for Photoshoot Rental</h2><p>Rent a traditional outfit per day for photoshoots and small events. Refundable deposit applies. Choose your date in the cart.</p></div><div class="g" id="g-Rentals"></div></div></section>
+<section id="jewellery"><div class="w"><div class="hd"><h2>Jewellery and Accessories</h2><p>Silver-style necklaces, bangles and ornaments worn at festivals.</p></div><div class="g" id="g-Jewellery"></div></div></section>
+<section id="crafts" class="alt"><div class="w"><div class="hd"><h2>Handicrafts and Traditional Art</h2><p>Baskets woven by hand from grass, reed and other natural materials.</p></div><div class="g" id="g-Handicrafts"></div></div></section>
+<div class="band"></div>
+<section id="heritage"><div class="w">
+<div class="hd"><h2>Cultural Heritage</h2><p>Lifestyle, festivals, stories and regional traditions. Practices vary between communities, so please confirm details with local elders.</p></div>
+<h3 class="sub">Traditional lifestyle</h3><div class="g" id="g-life"></div>
+<h3 class="sub">Festivals and celebrations</h3><div class="g" id="g-fest"></div>
+<h3 class="sub">Stories of Tharu culture</h3><div class="g" id="g-story"></div>
+<h3 class="sub">Regional collections</h3><div class="g" id="g-reg"></div>
+<h3 class="sub">Tharu dictionary</h3>
+<div class="tools"><input type="search" id="dq" placeholder="Search a word" aria-label="Search dictionary"></div>
+<div class="tw"><table id="dict"><thead><tr><th>Word</th><th>Nepali</th><th>English</th></tr></thead><tbody></tbody></table></div>
+<p class="small" style="margin-top:8px">Spellings and words vary by community. Please verify with Tharu speakers.</p>
+</div></section>
+<section id="shop" class="alt"><div class="w">
+<div class="hd"><h2>Shop</h2><p>Browse every product, save favourites to your wishlist and send your order on WhatsApp.</p></div>
+<div class="note"><b>Online payment only.</b> Pay by bank transfer and send the screenshot on WhatsApp. Cash is accepted only when you visit our shop. Prices are indicative and confirmed by the seller.</div>
+<div class="tools"><input type="search" id="q" placeholder="Search products" aria-label="Search products">
+<select id="fc" aria-label="Category"><option value="">All categories</option><option>Foods</option><option>Clothing</option><option>Rentals</option><option>Jewellery</option><option>Handicrafts</option></select>
+<select id="so" aria-label="Sort"><option value="">Sort: default</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="az">Name A to Z</option></select>
+<label><input type="checkbox" id="wo"> Wishlist only</label></div>
+<div class="g" id="g-shop"></div></div></section>
+<section id="gifts"><div class="w"><div class="hd"><h2>Cultural Gifts and Souvenirs</h2><p>Gift ideas built from our handicrafts and jewellery. Contact us for a custom set.</p></div><div class="g" id="g-gift"></div></div></section>
+<section id="booking" class="alt"><div class="w"><div class="hd"><h2>Booking and Payment</h2><p>Planning a birthday, family get-together, Maghi gathering or photoshoot? Tell us the date. We take small events only, not weddings.</p></div>
+<div class="ct"><form class="fm" id="bf">
+<div><label for="bn">Your name</label><input id="bn" required></div>
+<div><label for="bp">Phone number</label><input id="bp" type="tel" required></div>
+<div><label for="bt">Booking type</label><select id="bt"><option>Food booking</option><option>Photoshoot dress rental</option><option>Both food and dress</option></select></div>
+<div><label for="bd">Event date</label><input id="bd" type="date" required></div>
+<div><label for="bm">Number of people / details</label><textarea id="bm" rows="3"></textarea></div>
+<button class="btn" type="submit">Send Booking on WhatsApp</button>
+<p class="small">Food is booked 3 days ahead. An advance confirms your date; the amount is agreed on WhatsApp. Rental deposits are refundable.</p></form>
+<div class="pay"><h3>Pay by bank transfer</h3><p class="small" style="margin-bottom:6px">Online payment only. Cash is accepted only when you visit our shop.</p>
+<div class="bk"><div><span>Bank</span><b>Siddhartha Bank Limited</b></div></div>
+<div class="bk"><div><span>Account holder</span><b>Amisa Chaudhary</b></div><button class="cp2" data-cp="Amisa Chaudhary">Copy</button></div>
+<div class="bk"><div><span>Account number</span><b>01519280140</b></div><button class="cp2" data-cp="01519280140">Copy</button></div>
+<div class="mini"><b>How to pay:</b> 1. Order or book. 2. Send the amount by mobile banking, ConnectIPS or bank deposit. 3. WhatsApp the screenshot to 9762768146. 4. We confirm your order and date.</div></div></div></div></section>
+<section id="contact"><div class="w"><div class="hd"><h2>Contact Us</h2><p>Questions about products, orders or bookings? Reach us by email, phone or WhatsApp.</p></div>
+<div class="ct"><div class="cc">
+<a class="cd" href="mailto:amisachau123@gmail.com"><i>✉</i><div><b>Email</b><span>amisachau123@gmail.com</span></div></a>
+<a class="cd" href="tel:+9779762768146"><i>📞</i><div><b>Mobile</b><span>9762768146</span></div></a>
+<a class="cd" href="https://wa.me/9779762768146" target="_blank" rel="noopener"><i>💬</i><div><b>WhatsApp</b><span>9762768146</span></div></a>
+<div class="cd"><i>📍</i><div><b>Location</b><span>Nepalgunj, Nepal</span></div></div></div>
+<form class="fm" id="cf">
+<div><label for="cn">Full name</label><input id="cn" required autocomplete="name"></div>
+<div><label for="ce">Email</label><input id="ce" type="email" required autocomplete="email"></div>
+<div><label for="cs">Subject</label><input id="cs"></div>
+<div><label for="cm">Message</label><textarea id="cm" rows="4" required></textarea></div>
+<div class="row2"><button class="btn" type="submit">Send by Email</button><button class="btn" type="button" id="cwa" style="background:var(--br);color:var(--gd);border-color:var(--br)">Send on WhatsApp</button></div>
+<p class="small">The email button opens your email app with the message ready. Nothing is sent automatically.</p></form></div></div></section>
+</main>
+<div class="band"></div>
+<footer><div class="w"><div class="fg">
+<div><h3>THARU DHAROHAR</h3><p>Our Culture. Our Identity. Our Pride.</p><p style="font-size:.85rem;color:#bfb299">Tharu food booking, photoshoot dresses, jewellery and crafts.</p></div>
+<div><h3>Quick links</h3><a href="#about">About Us</a><a href="#heritage">Cultural Heritage</a><a href="#shop">Shop</a><a href="#booking">Booking</a><a href="#contact">Contact Us</a></div>
+<div><h3>Categories</h3><a class="fl" data-c="Foods">Foods</a><a class="fl" data-c="Clothing">Clothing</a><a class="fl" data-c="Rentals">Rentals</a><a class="fl" data-c="Jewellery">Jewellery</a><a class="fl" data-c="Handicrafts">Handicrafts</a></div>
+<div><h3>Contact</h3><p><a href="tel:+9779762768146">9762768146</a><a href="mailto:amisachau123@gmail.com">amisachau123@gmail.com</a>Nepalgunj, Nepal</p></div>
+<div><h3>Newsletter</h3><form class="nw" id="nf"><input type="email" placeholder="Your email" aria-label="Email" required><button class="btn" type="submit">Join</button></form></div>
+</div><div class="cp">Copyright © 2026 THARU DHAROHAR. All Rights Reserved.</div></div></footer>
+<button id="top" aria-label="Back to top">↑</button>
+<div id="vl"></div>
+<aside id="dr" aria-label="Shopping cart">
+<div class="dh"><h3>Your cart</h3><button class="ib" id="cx" aria-label="Close cart" style="color:var(--gd)">✕</button></div>
+<div class="db"><div id="ci"></div>
+<form class="fm" id="ck">
+<div class="mini"><label for="dm"><b>How do you want your order?</b></label><select id="dm"><option value="d">Home delivery (online payment)</option><option value="v">I will visit the shop (cash at shop)</option></select>
+<input id="km" type="number" min="1" step="0.5" placeholder="Distance from our shop in km" style="margin-top:8px"><div class="small" id="dn"></div></div>
+<div><div class="ln"><span>Items</span><span id="sb2">Rs 0</span></div><div class="ln"><span>Delivery charge</span><span id="dl">Rs 0</span></div><div class="ln t"><span>Total</span><span id="tt">Rs 0</span></div></div>
+<div id="dtw"><label for="kd">Date for food / rental</label><input id="kd" type="date"></div>
+<div><label for="kn">Name</label><input id="kn" required></div>
+<div><label for="kp">Phone number</label><input id="kp" type="tel" required></div>
+<div><label for="ka">Address / delivery area</label><input id="ka"></div>
 <div class="mini" id="pi"></div>
-<p class="note">After paying online, send the screenshot on WhatsApp. We confirm your order and delivery.</p></div>
-
-<script src="script.js"></script></body></html>
+<button class="btn" type="submit">Order on WhatsApp</button>
+<p class="small">After paying online, send the screenshot on WhatsApp. We confirm your order and delivery.</p></form></div>
+</aside>
+<div id="md" role="dialog" aria-modal="true" aria-label="Details"><div class="mb"><button class="x" aria-label="Close">×</button><div id="mc"></div></div></div>
+<div id="ts" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
